@@ -1,0 +1,42 @@
+name: Aniołek
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # skan co 10 minut (GitHub bywa opóźniony o kilka minut)
+    - cron: "0 19 * * *"     # podsumowanie codziennie o 20:00 czasu polskiego
+  workflow_dispatch: {}       # przycisk "Run workflow" do ręcznego uruchomienia
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aniolek
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Skan lub podsumowanie
+        env:
+          BITQUERY_TOKEN: ${{ secrets.BITQUERY_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 19 * * *" ]; then
+            python fomo_scout.py --summary
+          else
+            python fomo_scout.py -v
+          fi
+      - name: Zapisz stan (otwarte pozycje)
+        run: |
+          git config user.name "fomo-scout"
+          git config user.email "actions@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "Aktualizacja stanu" && git push)
