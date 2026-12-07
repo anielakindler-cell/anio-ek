@@ -1,4 +1,0 @@
-# Opcjonalnie: adresy portfeli Solana najlepszych traderów (jeden na linię).
-# Gdy któryś z nich kupi token przez Fomo, sygnał jest dużo silniejszy.
-# Przykład:
-# AdresPortfelaSolana123...   # nazwa tradera

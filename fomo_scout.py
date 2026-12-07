@@ -3,8 +3,8 @@
 Aniołek 😇 - automatyczna strategia alertów dla memecoinów z aplikacji Fomo.
 
 Co robi przy każdym uruchomieniu:
-  1. Sprawdza na blockchainie Solana, co właśnie kupują użytkownicy Fomo
-     (i opcjonalnie "smart money" - portfele najlepszych traderów).
+  1. Pobiera z GeckoTerminal (darmowe, bez klucza) memecoiny na Solanie, które
+     właśnie są najgorętsze - te same, za którymi gonią użytkownicy Fomo.
   2. Odrzuca ryzykowne tokeny (RugCheck) i te bez impetu (DexScreener).
   3. Wysyła alert KUP na Telegram - kupujesz ręcznie w Fomo za $2.
   4. Śledzi każdy alert i wysyła alerty SPRZEDAJ według zasad wyjścia.
@@ -13,7 +13,6 @@ Co robi przy każdym uruchomieniu:
 NICZEGO NIE KUPUJE ANI NIE SPRZEDAJE SAM. Nie potrzebuje klucza do portfela.
 
 Zmienne środowiskowe:
-  BITQUERY_TOKEN       - wymagany, darmowy z https://account.bitquery.io
   TELEGRAM_BOT_TOKEN   - opcjonalny, od @BotFather
   TELEGRAM_CHAT_ID     - opcjonalny, Twój numer czatu
 
@@ -34,12 +33,10 @@ import requests
 # STRATEGIA - wszystkie progi w jednym miejscu
 # ---------------------------------------------------------------------------
 CONFIG = {
-    # Sygnał z Fomo
-    "window_minutes": 60,          # okno liczenia zakupów
-    "recent_minutes": 15,          # okno "przyspieszenia"
-    "min_fomo_buyers": 8,          # min. różnych kupujących z Fomo w oknie
-    "min_recent_buyers": 3,        # min. kupujących w ostatnich 15 min (impet trwa)
-    "smart_buyer_bonus": 4,        # 1 smart-wallet liczy się jak 4 zwykłych
+    # Sygnał popularności (GeckoTerminal, trending na Solanie)
+    "trending_pages": 3,           # 3 strony x 20 = 60 najgorętszych pul
+    "min_buyers_h1": 150,          # min. różnych kupujących w ostatniej godzinie
+    "min_recent_buyers": 25,       # min. kupujących w ostatnich 15 min (impet trwa)
     # Bezpieczeństwo
     "min_liquidity_usd": 20_000,
     "min_fdv_usd": 100_000,
@@ -63,60 +60,37 @@ CONFIG = {
     "time_stop_hours": 48,          # po 48h bez 2x i poniżej 1.2x = sprzedaj wszystko
 }
 
-FOMO_SIGNER = "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"  # wg Bitquery, niepotwierdzony
-USDC = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
-WSOL = "So11111111111111111111111111111111111111112"
 HERE = Path(__file__).resolve().parent
 STATE_FILE = HERE / "state.json"
-SMART_FILE = HERE / "smart_wallets.txt"
-BITQUERY_URL = "https://streaming.bitquery.io/graphql"
-
-BITQUERY_QUERY = """
-query ($since: DateTime, $signer: String, $exclude: [String!], $owners: [String!]) {
-  Solana {
-    DEXTradeByTokens(
-      where: {
-        Transaction: {Signer: {is: $signer}, Result: {Success: true}}
-        Trade: {Side: {Type: {is: buy}}, Currency: {MintAddress: {notIn: $exclude}},
-                Account: {Owner: {in: $owners}}}
-        Block: {Time: {since: $since}}
-      }
-      orderBy: {descendingByField: "buyers"}
-      limit: {count: 40}
-    ) {
-      Trade { Currency { Name Symbol MintAddress } }
-      buyers: uniq(of: Trade_Account_Owner)
-    }
-  }
-}
-"""
+GECKO = "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+SKIP_MINTS = {"So11111111111111111111111111111111111111112",
+              "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"}
 
 
 # ---------------------------------------------------------------------------
 # Dane
 # ---------------------------------------------------------------------------
-def _since(minutes):
-    return (datetime.now(timezone.utc) - timedelta(minutes=minutes)).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-
-def bitquery(token, minutes, owners=None):
-    query = BITQUERY_QUERY if owners else BITQUERY_QUERY.replace(
-        ",\n                Account: {Owner: {in: $owners}}", "").replace(", $owners: [String!]", "")
-    variables = {"since": _since(minutes), "signer": FOMO_SIGNER, "exclude": [USDC, WSOL]}
-    if owners:
-        variables["owners"] = owners
-    r = requests.post(BITQUERY_URL, timeout=60,
-                      headers={"Authorization": f"Bearer {token}"},
-                      json={"query": query, "variables": variables})
-    r.raise_for_status()
-    data = r.json()
-    if data.get("errors"):
-        raise RuntimeError(f"Bitquery: {data['errors']}")
+def trending():
+    """Najgorętsze pule na Solanie: mint -> liczba kupujących 1h i 15 min."""
     out = {}
-    for row in data["data"]["Solana"]["DEXTradeByTokens"]:
-        c = row["Trade"]["Currency"]
-        out[c["MintAddress"]] = {"mint": c["MintAddress"], "symbol": c.get("Symbol") or "?",
-                                 "name": c.get("Name") or "", "buyers": int(row["buyers"])}
+    for page in range(1, CONFIG["trending_pages"] + 1):
+        r = requests.get(GECKO, params={"page": page, "duration": "1h"}, timeout=30,
+                         headers={"Accept": "application/json"})
+        r.raise_for_status()
+        for pool in r.json().get("data", []):
+            a = pool["attributes"]
+            mint = pool["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
+            if mint in SKIP_MINTS:
+                continue
+            tx = a.get("transactions") or {}
+            buyers = (tx.get("h1") or {}).get("buyers") or 0
+            recent = (tx.get("m15") or {}).get("buyers") or 0
+            name = a.get("name", "")
+            if mint not in out or buyers > out[mint]["buyers"]:
+                out[mint] = {"mint": mint, "symbol": name.split(" / ")[0], "name": name,
+                             "buyers": buyers, "recent": recent}
+        time.sleep(2)  # limit GeckoTerminal: 30 zapytań/min
     return out
 
 
@@ -149,13 +123,6 @@ def rugcheck(mint):
         return None
 
 
-def smart_wallets():
-    if not SMART_FILE.exists():
-        return []
-    return [ln.split("#")[0].strip() for ln in SMART_FILE.read_text().splitlines()
-            if ln.split("#")[0].strip()]
-
-
 # ---------------------------------------------------------------------------
 # Strategia
 # ---------------------------------------------------------------------------
@@ -169,10 +136,10 @@ def price(pair):
 def evaluate(tok, pair, rc):
     """Zwraca (ok, powody_odrzucenia)."""
     c, why = CONFIG, []
-    if tok["score"] < c["min_fomo_buyers"]:
-        why.append(f"słaby sygnał Fomo ({tok['score']})")
-    if tok["recent"] < c["min_recent_buyers"] and tok["smart"] == 0:
-        why.append(f"impet wygasa ({tok['recent']} kupujących w {c['recent_minutes']} min)")
+    if tok["buyers"] < c["min_buyers_h1"]:
+        why.append(f"za mało kupujących ({tok['buyers']}/h)")
+    if tok["recent"] < c["min_recent_buyers"]:
+        why.append(f"impet wygasa ({tok['recent']} kupujących w 15 min)")
     if not pair or price(pair) <= 0:
         return False, why + ["brak danych rynkowych"]
     liq = (pair.get("liquidity") or {}).get("usd") or 0
@@ -295,27 +262,17 @@ def check_sells(st):
              f"Adres: {m}")
 
 
-def check_buys(st, token, verbose):
+def check_buys(st, verbose):
     c = CONFIG
     today = datetime.now(timezone.utc).date().isoformat()
     sent_today = sum(1 for p in st["positions"].values() if p["entry_day"] == today)
     if sent_today >= c["max_buy_alerts_per_day"]:
         print("Dzienny limit alertów kupna osiągnięty.")
         return
-    main = bitquery(token, c["window_minutes"])
-    recent = bitquery(token, c["recent_minutes"])
-    sw = smart_wallets()
-    smart = bitquery(token, c["window_minutes"], owners=sw) if sw else {}
-    cands = []
-    for m, t in main.items():
-        if m in st["positions"]:
-            continue
-        t["recent"] = recent.get(m, {}).get("buyers", 0)
-        t["smart"] = smart.get(m, {}).get("buyers", 0)
-        t["score"] = t["buyers"] + c["smart_buyer_bonus"] * t["smart"]
-        if t["score"] >= c["min_fomo_buyers"]:
-            cands.append(t)
-    cands.sort(key=lambda t: t["score"], reverse=True)
+    main = trending()
+    cands = [t for m, t in main.items()
+             if m not in st["positions"] and t["buyers"] >= c["min_buyers_h1"]]
+    cands.sort(key=lambda t: t["buyers"], reverse=True)
     pairs = dexscreener([t["mint"] for t in cands]) if cands else {}
     sent = 0
     for t in cands:
@@ -333,11 +290,10 @@ def check_buys(st, token, verbose):
             "symbol": t["symbol"], "entry_price": p, "entry_ts": time.time(),
             "entry_day": today, "stage": 0, "peak_x": 1.0}
         tx = (pair.get("txns") or {}).get("h1") or {}
-        smart_txt = f" (w tym {t['smart']} smart money)" if t["smart"] else ""
         send(
             f"😇 Aniołek: 🟢 KUP {t['symbol']} za ${c['buy_amount_usd']} w Fomo\n"
             f"{t['name']}\n"
-            f"Kupujący z Fomo: {t['buyers']} w 1h, {t['recent']} w 15 min{smart_txt}\n"
+            f"Kupujący: {t['buyers']} w 1h, {t['recent']} w 15 min\n"
             f"Wycena: ${pair.get('fdv', 0):,.0f} | Płynność: ${pair['liquidity']['usd']:,.0f}\n"
             f"Zmiana 1h: {(pair.get('priceChange') or {}).get('h1')}% | "
             f"Kupna/sprzedaże 1h: {tx.get('buys')}/{tx.get('sells')}\n"
@@ -346,7 +302,7 @@ def check_buys(st, token, verbose):
             f"Wykres: {pair.get('url')}\n"
             f"Plan: przy 2x sprzedaj połowę. Dostaniesz alert SPRZEDAJ.")
         sent += 1
-    print(f"[{datetime.now():%H:%M}] Fomo: {len(main)} tokenów, kandydatów {len(cands)}, alertów {sent}.")
+    print(f"[{datetime.now():%H:%M}] Trending: {len(main)} tokenów, kandydatów {len(cands)}, alertów {sent}.")
 
 
 def summary(st):
@@ -378,11 +334,8 @@ def main():
             check_sells(st)
             summary(st)
         else:
-            token = os.getenv("BITQUERY_TOKEN")
-            if not token:
-                raise SystemExit("Brak BITQUERY_TOKEN - patrz README, krok 1.")
             check_sells(st)
-            check_buys(st, token, a.verbose)
+            check_buys(st, a.verbose)
     finally:
         save_state(st)
 
