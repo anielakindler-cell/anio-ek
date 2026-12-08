@@ -1,0 +1,40 @@
+name: Test Telegrama
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Sprawdź bota i wyślij wiadomość testową
+        env:
+          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          bot = os.environ["BOT"].strip(); chat = os.environ["CHAT"].strip()
+          print("Długość tokena:", len(bot), "| zawiera ':' ->", ":" in bot,
+                "| spacje na końcach:", os.environ["BOT"] != bot)
+          print("Chat ID to liczba:", chat.lstrip("-").isdigit(), "| długość:", len(chat))
+          def call(method, data=None):
+              url = f"https://api.telegram.org/bot{bot}/{method}"
+              body = urllib.parse.urlencode(data).encode() if data else None
+              try:
+                  with urllib.request.urlopen(url, body, timeout=20) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  return json.load(e)
+          me = call("getMe")
+          print("getMe:", "OK, bot @" + me["result"]["username"] if me.get("ok") else me)
+          upd = call("getUpdates")
+          if upd.get("ok"):
+              ids = {u.get("message", {}).get("chat", {}).get("id") for u in upd["result"]}
+              ids.discard(None)
+              print("Czaty, które napisały do bota:", len(ids),
+                    "| Twój Chat ID wśród nich:", any(str(i) == chat for i in ids))
+          s = call("sendMessage", {"chat_id": chat, "text": "😇 Aniołek: test połączenia działa!"})
+          print("sendMessage:", "OK - wiadomość wysłana" if s.get("ok") else s)
+          PY
