@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7200712060525145
+   "last_x": 0.6724521584334668
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -38,7 +38,9 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.054294362466894,
-   "last_x": 0.5397275822928491
+   "last_x": 0.002516080211880439,
+   "closed": true,
+   "exit_x": 0.002516080211880439
   },
   "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump": {
    "symbol": "BitJesus",
@@ -58,7 +60,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.290519877675841,
-   "last_x": 1.11131498470948
+   "last_x": 1.0489296636085628
   },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "symbol": "CLAUDIA",
@@ -66,12 +68,22 @@
    "entry_ts": 1796746595.8476396,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0101801096319498,
+   "last_x": 1.0101801096319498
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
    "entry_price": 0.003115,
    "entry_ts": 1796746596.8517451,
+   "entry_day": "2026-12-08",
+   "stage": 0,
+   "peak_x": 1.010593900481541,
+   "last_x": 1.010593900481541
+  },
+  "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
+   "symbol": "Shitcoin",
+   "entry_price": 0.0002219,
+   "entry_ts": 1796748475.2605164,
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0
