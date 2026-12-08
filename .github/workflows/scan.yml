@@ -1,13 +1,18 @@
 name: Aniołek
 
+# GitHub uruchamia harmonogramy (cron) bardzo nieregularnie, dlatego Aniołek
+# pracuje w pętli: jedno uruchomienie skanuje co 10 minut przez ok. 5,5 godziny,
+# a na końcu samo uruchamia następne. Cron co 6 godzin to tylko zapas,
+# gdyby łańcuch się przerwał.
+
 on:
   schedule:
-    - cron: "*/10 * * * *"   # skan co 10 minut (GitHub bywa opóźniony o kilka minut)
-    - cron: "0 19 * * *"     # podsumowanie codziennie o 20:00 czasu polskiego
+    - cron: "17 */6 * * *"
   workflow_dispatch: {}       # przycisk "Run workflow" do ręcznego uruchomienia
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: aniolek
@@ -16,26 +21,31 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Skan lub podsumowanie
+      - name: Skanuj co 10 minut
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          if [ "${{ github.event.schedule }}" = "0 19 * * *" ]; then
-            python fomo_scout.py --summary
-          else
-            python fomo_scout.py -v
-          fi
-      - name: Zapisz stan (otwarte pozycje)
-        run: |
-          git config user.name "fomo-scout"
+          git config user.name "aniolek"
           git config user.email "actions@users.noreply.github.com"
-          git add state.json
-          git diff --cached --quiet || (git commit -m "Aktualizacja stanu" && git push)
+          for i in $(seq 1 30); do
+            python fomo_scout.py -v || echo "Skan nieudany, próbuję dalej"
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Aktualizacja stanu"
+              git pull -q --rebase origin main && git push -q || echo "Zapis stanu nieudany"
+            fi
+            [ "$i" -lt 30 ] && sleep 600
+          done
+      - name: Uruchom następną zmianę
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run scan.yml --ref main --repo ${{ github.repository }}

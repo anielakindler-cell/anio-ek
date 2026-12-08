@@ -218,10 +218,13 @@ def send(text):
     bot, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if bot and chat:
         try:
-            requests.post(f"https://api.telegram.org/bot{bot}/sendMessage", timeout=30,
-                          json={"chat_id": chat, "text": text, "disable_web_page_preview": True})
+            r = requests.post(f"https://api.telegram.org/bot{bot}/sendMessage", timeout=30,
+                              json={"chat_id": chat, "text": text,
+                                    "disable_web_page_preview": True})
+            ok = r.ok and r.json().get("ok")
+            print("Telegram: wysłano" if ok else f"Telegram BŁĄD: {r.status_code} {r.text[:200]}")
         except requests.RequestException as e:
-            print(f"Telegram: {e}")
+            print(f"Telegram BŁĄD: {e}")
 
 
 def load_state():
@@ -336,6 +339,10 @@ def main():
         else:
             check_sells(st)
             check_buys(st, a.verbose)
+            today = datetime.now(timezone.utc).date().isoformat()
+            if datetime.now(timezone.utc).hour >= 19 and st.get("last_summary") != today:
+                summary(st)  # codziennie ok. 20:00 czasu polskiego
+                st["last_summary"] = today
     finally:
         save_state(st)
 

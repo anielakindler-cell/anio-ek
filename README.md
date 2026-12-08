@@ -22,7 +22,7 @@ Oparta na tym, co robią najlepsi traderzy Fomo: niemal cały ich zysk pochodzi 
 4. Jeśli po **48 godzinach** nie urósł nawet o 20%, sprzedaj wszystko.
 
 **Limity:** maks. 10 alertów kupna dziennie (czyli maks. $20 dziennie).
-Codziennie o 20:00 dostajesz podsumowanie: ile strategia zarobiła lub straciła.
+Codziennie ok. 20:00 dostajesz podsumowanie: ile strategia zarobiła lub straciła.
 
 Wszystkie progi są na górze pliku `fomo_scout.py` w sekcji `CONFIG`.
 
@@ -45,7 +45,7 @@ Repozytorium na Twoim GitHubie jest już przygotowane. Musisz tylko dodać 2 klu
 
 ### Krok 3: uruchom
 1. W repozytorium wejdź w zakładkę **Actions**. Jeśli GitHub zapyta, kliknij **I understand… enable them**.
-2. Wybierz **Aniołek** → **Run workflow**. Od teraz działa samo co 10 minut.
+2. Wybierz **Aniołek** → **Run workflow**. Od teraz działa samo co 10 minut, przez całą dobę.
 
 ## Co robić z alertem
 - **🟢 KUP**: otwórz Fomo, wyszukaj token po adresie z alertu, kup za $2.
