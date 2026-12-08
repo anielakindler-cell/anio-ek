@@ -41,4 +41,10 @@ jobs:
               print("Zapisany Chat ID:", chat[:3] + "…" + chat[-2:])
           s = call("sendMessage", {"chat_id": chat, "text": "😇 Aniołek: test połączenia działa!"})
           print("sendMessage:", "OK - wiadomość wysłana" if s.get("ok") else s)
+          if not s.get("ok") and upd.get("ok") and len(ids) == 1:
+              real = str(next(iter(ids)))
+              msg = ("😇 Aniołek: znalazłem Twój czat! Twój prawidłowy Chat ID to:\n\n" + real +
+                     "\n\nSkopiuj tę liczbę i wklej ją na GitHubie w sekrecie TELEGRAM_CHAT_ID.")
+              f = call("sendMessage", {"chat_id": real, "text": msg})
+              print("Wysłano prawidłowy Chat ID na Telegram:", "OK" if f.get("ok") else f)
           PY
