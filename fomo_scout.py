@@ -215,7 +215,8 @@ def position_value(pos, x_now):
 # ---------------------------------------------------------------------------
 def send(text):
     print(text + "\n")
-    bot, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+    bot = (os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
     if bot and chat:
         try:
             r = requests.post(f"https://api.telegram.org/bot{bot}/sendMessage", timeout=30,
