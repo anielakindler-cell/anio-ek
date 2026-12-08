@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.67601246105919
+   "last_x": 0.6929238985313753
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -60,7 +60,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.290519877675841,
-   "last_x": 1.0244648318042815
+   "last_x": 0.9602446483180428
   },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "symbol": "CLAUDIA",
@@ -68,8 +68,8 @@
    "entry_ts": 1796746595.8476396,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.0101801096319498,
-   "last_x": 1.0101801096319498
+   "peak_x": 1.0156617071260767,
+   "last_x": 1.0156617071260767
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -78,7 +78,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.010593900481541,
-   "last_x": 1.0102728731942214
+   "last_x": 1.0009630818619581
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -86,8 +86,8 @@
    "entry_ts": 1796748475.2605164,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.0094637223974763,
-   "last_x": 1.0094637223974763
+   "peak_x": 1.1221270842721947,
+   "last_x": 1.1221270842721947
   }
  },
  "rejected_seen": {}
