@@ -6,7 +6,8 @@
    "entry_ts": 1796659929.8639085,
    "entry_day": "2026-12-07",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.9809058614564831
   },
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": {
    "symbol": "Pois",
@@ -14,13 +15,39 @@
    "entry_ts": 1796659937.4514053,
    "entry_day": "2026-12-07",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.7819314641744549
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
    "entry_price": 0.0004209,
    "entry_ts": 1796659937.7873237,
    "entry_day": "2026-12-07",
+   "stage": 0,
+   "peak_x": 1.0,
+   "last_x": 0.6844856260394393
+  },
+  "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": {
+   "symbol": "Flokimas",
+   "entry_price": 0.0005286,
+   "entry_ts": 1796705601.449097,
+   "entry_day": "2026-12-08",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump": {
+   "symbol": "BitJesus",
+   "entry_price": 0.0003801,
+   "entry_ts": 1796705605.423799,
+   "entry_day": "2026-12-08",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": {
+   "symbol": "SANTAHAT",
+   "entry_price": 0.0001635,
+   "entry_ts": 1796705606.9534414,
+   "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0
   }
