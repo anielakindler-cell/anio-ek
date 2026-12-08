@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7263017356475301
+   "last_x": 0.7258566978193147
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -60,7 +60,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.290519877675841,
-   "last_x": 1.0116207951070337
+   "last_x": 0.9688073394495413
   },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "symbol": "CLAUDIA",
@@ -69,7 +69,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1527016444792482,
-   "last_x": 1.1166797180892718
+   "last_x": 1.105716523101018
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -78,7 +78,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0247191011235954,
-   "last_x": 1.0134831460674156
+   "last_x": 0.9967897271268058
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -87,7 +87,9 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2176656151419558,
-   "last_x": 0.4386210004506535
+   "last_x": 0.37120324470482197,
+   "closed": true,
+   "exit_x": 0.37120324470482197
   },
   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
    "symbol": "GRINDOOR",
@@ -96,7 +98,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0945072697899838,
-   "last_x": 1.0787560581583198
+   "last_x": 1.0335218093699514
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "symbol": "Poppy",
@@ -105,7 +107,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.8429510591672754
+   "last_x": 0.9554419284149015
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -114,7 +116,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.058867924528302,
-   "last_x": 1.058867924528302
+   "last_x": 0.97
   },
   "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump": {
    "symbol": "HOE",
@@ -123,7 +125,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.3650934995547641,
-   "last_x": 0.7455921638468388
+   "last_x": 0.8820124666073018
   }
  },
  "rejected_seen": {},
