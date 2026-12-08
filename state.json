@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7347574543836226
+   "last_x": 0.7222963951935916
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -60,7 +60,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.290519877675841,
-   "last_x": 0.9155963302752295
+   "last_x": 0.9272171253822631
   },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "symbol": "CLAUDIA",
@@ -68,8 +68,8 @@
    "entry_ts": 1796746595.8476396,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.1213782302270947,
-   "last_x": 1.090837901331245
+   "peak_x": 1.1221613155833987,
+   "last_x": 1.1221613155833987
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -78,7 +78,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0218298555377208,
-   "last_x": 1.0218298555377208
+   "last_x": 1.007704654895666
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -87,7 +87,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2176656151419558,
-   "last_x": 1.0256872465074358
+   "last_x": 0.8666065795403335
   },
   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
    "symbol": "GRINDOOR",
@@ -96,7 +96,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0945072697899838,
-   "last_x": 0.9474959612277868
+   "last_x": 0.9349757673667205
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "symbol": "Poppy",
@@ -105,7 +105,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9057706355003653
+   "last_x": 0.95836376917458
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -113,8 +113,8 @@
    "entry_ts": 1796752206.486137,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.0167924528301888,
-   "last_x": 0.980566037735849
+   "peak_x": 1.030377358490566,
+   "last_x": 1.030377358490566
   },
   "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump": {
    "symbol": "HOE",
@@ -122,7 +122,8 @@
    "entry_ts": 1796753439.8972738,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.7704363312555654
   }
  },
  "rejected_seen": {}
