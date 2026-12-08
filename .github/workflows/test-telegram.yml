@@ -35,6 +35,10 @@ jobs:
               ids.discard(None)
               print("Czaty, które napisały do bota:", len(ids),
                     "| Twój Chat ID wśród nich:", any(str(i) == chat for i in ids))
+              for i in ids:
+                  # pokazujemy tylko 3 pierwsze i 2 ostatnie cyfry
+                  print("  czat:", str(i)[:3] + "…" + str(i)[-2:], "| długość:", len(str(i)))
+              print("Zapisany Chat ID:", chat[:3] + "…" + chat[-2:])
           s = call("sendMessage", {"chat_id": chat, "text": "😇 Aniołek: test połączenia działa!"})
           print("sendMessage:", "OK - wiadomość wysłana" if s.get("ok") else s)
           PY
