@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7334223408989764
+   "last_x": 0.7191811303960838
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -60,7 +60,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.290519877675841,
-   "last_x": 0.9571865443425077
+   "last_x": 0.9688073394495413
   },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "symbol": "CLAUDIA",
@@ -68,8 +68,8 @@
    "entry_ts": 1796746595.8476396,
    "entry_day": "2026-12-08",
    "stage": 0,
-   "peak_x": 1.1464369616288175,
-   "last_x": 1.1464369616288175
+   "peak_x": 1.1527016444792482,
+   "last_x": 1.1527016444792482
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -78,7 +78,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0247191011235954,
-   "last_x": 1.0247191011235954
+   "last_x": 1.018298555377207
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -87,7 +87,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2176656151419558,
-   "last_x": 0.8445245606128887
+   "last_x": 0.6074808472284813
   },
   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": {
    "symbol": "GRINDOOR",
@@ -96,7 +96,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0945072697899838,
-   "last_x": 0.922859450726979
+   "last_x": 1.0306946688206786
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "symbol": "Poppy",
@@ -105,7 +105,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.8027757487216948
+   "last_x": 0.743608473338203
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -114,7 +114,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.030377358490566,
-   "last_x": 0.9664150943396227
+   "last_x": 1.028301886792453
   },
   "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump": {
    "symbol": "HOE",
@@ -123,7 +123,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.3650934995547641,
-   "last_x": 0.9946571682991986
+   "last_x": 1.195013357079252
   }
  },
  "rejected_seen": {}
