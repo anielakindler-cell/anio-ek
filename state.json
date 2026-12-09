@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6306186025812195
+   "last_x": 0.6234979973297731
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -71,7 +71,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2153484729835553,
-   "last_x": 1.1566170712607675
+   "last_x": 1.1456538762725137
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -80,7 +80,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.9319422150882826
+   "last_x": 0.9235955056179774
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -111,7 +111,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6224251278305333
+   "last_x": 0.6296566837107378
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -141,8 +141,8 @@
    "entry_ts": 1796774576.3354623,
    "entry_day": "2026-12-09",
    "stage": 0,
-   "peak_x": 1.4157159155733028,
-   "last_x": 1.3861950941243582
+   "peak_x": 1.5088419851682828,
+   "last_x": 1.5088419851682828
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -151,7 +151,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6436468646864686
+   "last_x": 0.6115511551155115
   },
   "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": {
    "symbol": "bullieve",
@@ -160,7 +160,7 @@
    "entry_day": "2026-12-09",
    "stage": 1,
    "peak_x": 5.477255779269202,
-   "last_x": 4.153616703952274,
+   "last_x": 4.25055928411633,
    "half_x": 2.791946308724832
   },
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
@@ -170,7 +170,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6731691717300927,
-   "last_x": 1.1442276942756635
+   "last_x": 1.1378317876559
   },
   "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": {
    "symbol": "RWA",
@@ -236,7 +236,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7380426784400295
+   "last_x": 0.7159676232523914
   }
  },
  "rejected_seen": {},
