@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7169559412550067
+   "last_x": 0.6786826880284825
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -71,7 +71,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1949882537196554,
-   "last_x": 1.1018010963194989
+   "last_x": 1.0892717306186375
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -80,7 +80,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.9601926163723916
+   "last_x": 0.967255216693419
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -111,7 +111,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7677136596055515
+   "last_x": 0.7633308984660336
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -120,7 +120,9 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.058867924528302,
-   "last_x": 0.5035849056603774
+   "last_x": 0.39113207547169815,
+   "closed": true,
+   "exit_x": 0.39113207547169815
   },
   "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump": {
    "symbol": "HOE",
@@ -140,7 +142,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.2616942384483743,
-   "last_x": 1.0229606389047348
+   "last_x": 0.9757558471192243
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -149,7 +151,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9166666666666666
+   "last_x": 0.6872937293729373
   },
   "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": {
    "symbol": "bullieve",
@@ -158,7 +160,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.477628635346756,
-   "last_x": 0.9202087994034301
+   "last_x": 0.964951528709918
   },
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
    "symbol": "BITCAT",
@@ -167,7 +169,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0543652062679885,
-   "last_x": 0.7236968340262232
+   "last_x": 0.7294531499840101
   },
   "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": {
    "symbol": "RWA",
@@ -188,7 +190,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6611620795107034,
-   "last_x": 0.8648318042813455
+   "last_x": 0.8042813455657493
   },
   "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": {
    "symbol": "RUMORS",
@@ -197,7 +199,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.2640264026402641,
-   "last_x": 1.1901815181518152
+   "last_x": 1.087046204620462
   },
   "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": {
    "symbol": "AMEP",
@@ -206,7 +208,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0846466093600764,
-   "last_x": 1.0846466093600764
+   "last_x": 1.073901623686724
   },
   "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump": {
    "symbol": "RUMORS",
@@ -215,8 +217,10 @@
    "entry_day": "2026-12-09",
    "stage": 1,
    "peak_x": 2.5566286215978926,
-   "last_x": 2.5566286215978926,
-   "half_x": 2.5566286215978926
+   "last_x": 0.9455662862159789,
+   "half_x": 2.5566286215978926,
+   "closed": true,
+   "exit_x": 0.9455662862159789
   },
   "jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr": {
    "symbol": "Quanticular",
@@ -225,7 +229,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.972038263428992
+   "last_x": 0.9617365710080943
   }
  },
  "rejected_seen": {},
