@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.645749888740543
+   "last_x": 0.6315086782376502
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -71,7 +71,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2153484729835553,
-   "last_x": 1.158966327329679
+   "last_x": 1.1769772905246672
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -80,7 +80,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.9393258426966292
+   "last_x": 0.9762439807383627
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -111,7 +111,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.5389335281227173
+   "last_x": 0.5167275383491601
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -142,7 +142,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.5687393040501998,
-   "last_x": 1.4289788933257275
+   "last_x": 1.3536794067313176
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -151,7 +151,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6718646864686468
+   "last_x": 0.6523102310231024
   },
   "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": {
    "symbol": "bullieve",
@@ -160,7 +160,7 @@
    "entry_day": "2026-12-09",
    "stage": 1,
    "peak_x": 5.477255779269202,
-   "last_x": 3.5976882923191646,
+   "last_x": 3.560775540641312,
    "half_x": 2.791946308724832
   },
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
@@ -170,7 +170,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6731691717300927,
-   "last_x": 0.8746402302526383
+   "last_x": 0.7579149344419571
   },
   "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": {
    "symbol": "RWA",
@@ -236,7 +236,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6417218543046358
+   "last_x": 0.6200883002207506
   }
  },
  "rejected_seen": {},
