@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6226079216733423
+   "last_x": 0.6101468624833112
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -71,7 +71,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2153484729835553,
-   "last_x": 1.2098668754894284
+   "last_x": 1.2153484729835553
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -80,7 +80,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.946067415730337
+   "last_x": 0.931621187800963
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -111,7 +111,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.5902848794740686
+   "last_x": 0.6695398100803507
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -141,8 +141,8 @@
    "entry_ts": 1796774576.3354623,
    "entry_day": "2026-12-09",
    "stage": 0,
-   "peak_x": 1.2616942384483743,
-   "last_x": 1.2547062179121506
+   "peak_x": 1.2622646891043925,
+   "last_x": 1.2622646891043925
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -151,7 +151,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6025577557755775
+   "last_x": 0.5982673267326732
   },
   "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": {
    "symbol": "bullieve",
@@ -160,7 +160,7 @@
    "entry_day": "2026-12-09",
    "stage": 1,
    "peak_x": 5.477255779269202,
-   "last_x": 4.466815809097688,
+   "last_x": 4.7539149888143175,
    "half_x": 2.791946308724832
   },
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
@@ -170,7 +170,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6731691717300927,
-   "last_x": 0.9702590342181003
+   "last_x": 1.0885833066837223
   },
   "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": {
    "symbol": "RWA",
@@ -202,7 +202,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.2640264026402641,
-   "last_x": 0.566006600660066
+   "last_x": 0.5705445544554455
   },
   "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": {
    "symbol": "AMEP",
@@ -234,7 +234,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.6817512877115527
+   "last_x": 0.633112582781457
   }
  },
  "rejected_seen": {},
