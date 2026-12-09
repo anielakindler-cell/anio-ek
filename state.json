@@ -18,7 +18,7 @@
    "entry_day": "2026-12-07",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7383177570093459
+   "last_x": 0.7352024922118381
   },
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "symbol": "Blip",
@@ -71,7 +71,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1949882537196554,
-   "last_x": 1.0900548159749412
+   "last_x": 1.081440877055599
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -80,7 +80,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 1.0298555377207061
+   "last_x": 1.001605136436597
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -111,7 +111,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7017531044558072
+   "last_x": 0.7472607742878014
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -120,7 +120,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.058867924528302,
-   "last_x": 0.7120754716981132
+   "last_x": 0.7037735849056604
   },
   "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump": {
    "symbol": "HOE",
@@ -139,8 +139,8 @@
    "entry_ts": 1796774576.3354623,
    "entry_day": "2026-12-09",
    "stage": 0,
-   "peak_x": 1.0390758699372504,
-   "last_x": 1.0390758699372504
+   "peak_x": 1.2114945807187678,
+   "last_x": 1.2114945807187678
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -149,7 +149,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9117161716171617
+   "last_x": 0.8514851485148515
   },
   "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": {
    "symbol": "bullieve",
@@ -157,12 +157,22 @@
    "entry_ts": 1796775204.492448,
    "entry_day": "2026-12-09",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.064876957494407,
+   "last_x": 1.064876957494407
   },
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
    "symbol": "BITCAT",
    "entry_price": 0.0003127,
    "entry_ts": 1796775205.5491264,
+   "entry_day": "2026-12-09",
+   "stage": 0,
+   "peak_x": 1.017268947873361,
+   "last_x": 1.017268947873361
+  },
+  "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": {
+   "symbol": "RWA",
+   "entry_price": 0.0001036,
+   "entry_ts": 1796775842.7662058,
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.0
