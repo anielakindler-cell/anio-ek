@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 1.047768206734534
+   "last_x": 1.0759592795614723
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.8696629213483146
+   "last_x": 0.8821829855537721
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.6552227903579255
+   "last_x": 1.5799853907962016
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -144,7 +144,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6200798630918427,
-   "last_x": 0.6908157444381061
+   "last_x": 0.6615801483171705
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -254,12 +254,30 @@
    "entry_ts": 1796860973.4741502,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.9942354050938056
   },
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
    "symbol": "TWO",
    "entry_price": 0.0006901,
    "entry_ts": 1796860977.6195498,
+   "entry_day": "2026-12-10",
+   "stage": 0,
+   "peak_x": 1.0401391102738733,
+   "last_x": 1.0401391102738733
+  },
+  "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
+   "symbol": "REVBTC",
+   "entry_price": 0.001005,
+   "entry_ts": 1796861588.4771457,
+   "entry_day": "2026-12-10",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
+   "symbol": "CLAWDE",
+   "entry_price": 0.000548,
+   "entry_ts": 1796861589.174716,
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0
