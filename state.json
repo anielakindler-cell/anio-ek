@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 1.0109631949882536
+   "last_x": 1.0172278778386843
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.0241051862673485
+   "last_x": 1.0270270270270272
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -144,7 +144,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6200798630918427,
-   "last_x": 0.6732743867655447
+   "last_x": 0.6695664575014261
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -267,7 +267,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.4650050717287348,
-   "last_x": 1.0155049992754672
+   "last_x": 0.9926097667004781
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
    "symbol": "REVBTC",
@@ -288,7 +288,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.6016423357664236,
-   "last_x": 1.1136861313868613
+   "last_x": 1.1388686131386863
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
    "symbol": "QEPE",
@@ -296,8 +296,8 @@
    "entry_ts": 1796862204.4725125,
    "entry_day": "2026-12-10",
    "stage": 1,
-   "peak_x": 7.981907894736842,
-   "last_x": 7.981907894736842,
+   "peak_x": 8.330592105263158,
+   "last_x": 8.330592105263158,
    "half_x": 3.254934210526316
   },
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": {
@@ -307,7 +307,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.9229671897289586
+   "last_x": 0.9194008559201141
   }
  },
  "rejected_seen": {},
