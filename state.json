@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 1.0469851213782302
+   "last_x": 0.9976507439310884
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.8953451043338683
+   "last_x": 0.8812199036918138
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.5829072315558803
+   "last_x": 1.5200876552227904
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -144,7 +144,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6200798630918427,
-   "last_x": 0.6456075299486594
+   "last_x": 0.6334854535082716
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -254,8 +254,8 @@
    "entry_ts": 1796860973.4741502,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.009223351849911,
-   "last_x": 1.009223351849911
+   "peak_x": 1.0732627607169059,
+   "last_x": 1.0732627607169059
   },
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
    "symbol": "TWO",
@@ -264,7 +264,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.4650050717287348,
-   "last_x": 1.4650050717287348
+   "last_x": 1.292421388204608
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
    "symbol": "REVBTC",
@@ -273,7 +273,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.1482587064676617,
-   "last_x": 1.0079601990049751
+   "last_x": 1.1472636815920396
   },
   "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
    "symbol": "CLAWDE",
@@ -281,8 +281,8 @@
    "entry_ts": 1796861589.174716,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.0089416058394163,
-   "last_x": 0.9927007299270073
+   "peak_x": 1.0711678832116789,
+   "last_x": 1.0711678832116789
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
    "symbol": "QEPE",
@@ -290,8 +290,8 @@
    "entry_ts": 1796862204.4725125,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.2574013157894737,
-   "last_x": 1.2574013157894737
+   "peak_x": 1.876644736842105,
+   "last_x": 1.876644736842105
   }
  },
  "rejected_seen": {},
