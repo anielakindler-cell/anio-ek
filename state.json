@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 0.9718089271730618
+   "last_x": 0.9553641346906814
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.8459069020866774
+   "last_x": 0.8279293739967897
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.0598977355734114
+   "last_x": 1.0715850986121256
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -267,9 +267,10 @@
    "entry_price": 0.0006901,
    "entry_ts": 1796860977.6195498,
    "entry_day": "2026-12-10",
-   "stage": 0,
-   "peak_x": 1.8837849587016373,
-   "last_x": 1.8837849587016373
+   "stage": 1,
+   "peak_x": 2.067816258513259,
+   "last_x": 2.067816258513259,
+   "half_x": 2.067816258513259
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
    "symbol": "REVBTC",
@@ -290,7 +291,7 @@
    "entry_day": "2026-12-10",
    "stage": 1,
    "peak_x": 2.644160583941606,
-   "last_x": 2.206204379562044,
+   "last_x": 2.1514598540145986,
    "half_x": 2.065693430656934
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
@@ -312,7 +313,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.8922967189728958
+   "last_x": 0.851283880171184
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -321,7 +322,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.485884101040119,
-   "last_x": 1.3933878157503716
+   "last_x": 1.348068350668648
   },
   "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump": {
    "symbol": "QOGE",
@@ -340,8 +341,8 @@
    "entry_ts": 1796879843.6077538,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.0203969128996693,
-   "last_x": 0.9266813671444322
+   "peak_x": 1.0485115766262403,
+   "last_x": 1.0485115766262403
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
