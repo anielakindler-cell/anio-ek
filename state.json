@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 1.0250587314017228
+   "last_x": 1.0195771339075959
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.8475120385232744
+   "last_x": 0.8394863563402889
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 0.9810080350620892
+   "last_x": 1.0197224251278305
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -144,7 +144,9 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6200798630918427,
-   "last_x": 0.427124928693668
+   "last_x": 0.37507130633200225,
+   "closed": true,
+   "exit_x": 0.37507130633200225
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -267,7 +269,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.657730763657441,
-   "last_x": 1.3487900304303724
+   "last_x": 1.2995218084335602
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
    "symbol": "REVBTC",
@@ -287,8 +289,8 @@
    "entry_ts": 1796861589.174716,
    "entry_day": "2026-12-10",
    "stage": 1,
-   "peak_x": 2.468978102189781,
-   "last_x": 2.468978102189781,
+   "peak_x": 2.4854014598540144,
+   "last_x": 2.4854014598540144,
    "half_x": 2.065693430656934
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
@@ -310,7 +312,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.908345221112696
+   "last_x": 0.8951497860199715
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -319,7 +321,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.1801634472511147,
-   "last_x": 0.7329123328380387
+   "last_x": 0.6901931649331352
   },
   "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump": {
    "symbol": "QOGE",
@@ -339,7 +341,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0104740904079381,
-   "last_x": 0.9200661521499448
+   "last_x": 0.9327453142227121
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
