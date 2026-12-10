@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 1.0344557556773688
+   "last_x": 1.0399373531714957
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.7987158908507224
+   "last_x": 0.7759229534510432
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.039444850255661
+   "last_x": 1.0496712929145362
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -144,7 +144,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6200798630918427,
-   "last_x": 0.832002281802624
+   "last_x": 0.7816600114090132
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -267,7 +267,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.4650050717287348,
-   "last_x": 1.0349224750036226
+   "last_x": 1.110853499492827
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
    "symbol": "REVBTC",
@@ -288,7 +288,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.6016423357664236,
-   "last_x": 1.2434306569343065
+   "last_x": 1.0806569343065693
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
    "symbol": "QEPE",
@@ -297,7 +297,7 @@
    "entry_day": "2026-12-10",
    "stage": 1,
    "peak_x": 9.851973684210527,
-   "last_x": 9.851973684210527,
+   "last_x": 8.52796052631579,
    "half_x": 3.254934210526316
   },
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": {
@@ -307,7 +307,15 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.9022824536376605
+   "last_x": 0.898002853067047
+  },
+  "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
+   "symbol": "SHRINCS",
+   "entry_price": 0.0002692,
+   "entry_ts": 1796874882.1920288,
+   "entry_day": "2026-12-10",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
