@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 1.0352388410336728
+   "last_x": 1.0422866092404073
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.7903691813804173
+   "last_x": 0.7887640449438201
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.1249086924762601
+   "last_x": 1.1592403214024838
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -144,7 +144,7 @@
    "entry_day": "2026-12-09",
    "stage": 0,
    "peak_x": 1.6200798630918427,
-   "last_x": 0.7979178551055334
+   "last_x": 0.8652310325156873
   },
   "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1": {
    "symbol": "NEURALESE",
@@ -266,8 +266,8 @@
    "entry_ts": 1796860977.6195498,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.4650050717287348,
-   "last_x": 1.4112447471380958
+   "peak_x": 1.657730763657441,
+   "last_x": 1.657730763657441
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
    "symbol": "REVBTC",
@@ -288,7 +288,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.6016423357664236,
-   "last_x": 1.424270072992701
+   "last_x": 1.4403284671532848
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
    "symbol": "QEPE",
@@ -297,7 +297,7 @@
    "entry_day": "2026-12-10",
    "stage": 1,
    "peak_x": 9.851973684210527,
-   "last_x": 5.317434210526316,
+   "last_x": 5.8042763157894735,
    "half_x": 3.254934210526316
   },
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": {
@@ -307,7 +307,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.8869472182596291
+   "last_x": 0.8388017118402282
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -316,7 +316,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.1801634472511147,
-   "last_x": 0.8053491827637446
+   "last_x": 0.7904903417533433
   },
   "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump": {
    "symbol": "QOGE",
@@ -328,6 +328,14 @@
    "last_x": 0.2963308872581721,
    "closed": true,
    "exit_x": 0.2963308872581721
+  },
+  "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": {
+   "symbol": "PINO",
+   "entry_price": 0.001814,
+   "entry_ts": 1796879843.6077538,
+   "entry_day": "2026-12-10",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
