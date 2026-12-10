@@ -73,7 +73,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.2662490211433046,
-   "last_x": 0.9671104150352389
+   "last_x": 0.9796397807361003
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "symbol": "mihao",
@@ -82,7 +82,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.1380417335473514,
-   "last_x": 0.8494382022471909
+   "last_x": 0.8574638844301766
   },
   "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
    "symbol": "Shitcoin",
@@ -113,7 +113,7 @@
    "entry_day": "2026-12-08",
    "stage": 0,
    "peak_x": 1.794010226442659,
-   "last_x": 1.2403214024835647
+   "last_x": 1.2512783053323593
   },
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": {
    "symbol": "LIANG",
@@ -269,7 +269,7 @@
    "entry_day": "2026-12-10",
    "stage": 1,
    "peak_x": 3.50673815389074,
-   "last_x": 3.041588175626721,
+   "last_x": 3.009708737864077,
    "half_x": 2.067816258513259
   },
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": {
@@ -291,7 +291,7 @@
    "entry_day": "2026-12-10",
    "stage": 1,
    "peak_x": 2.644160583941606,
-   "last_x": 2.0529197080291968,
+   "last_x": 2.0291970802919708,
    "half_x": 2.065693430656934
   },
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
@@ -313,7 +313,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.8002853067047075
+   "last_x": 0.8049215406562054
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -322,7 +322,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.485884101040119,
-   "last_x": 0.986998514115899
+   "last_x": 0.9713967310549778
   },
   "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump": {
    "symbol": "QOGE",
@@ -341,8 +341,8 @@
    "entry_ts": 1796879843.6077538,
    "entry_day": "2026-12-10",
    "stage": 0,
-   "peak_x": 1.0485115766262403,
-   "last_x": 1.0248070562293274
+   "peak_x": 1.0738699007717751,
+   "last_x": 1.0738699007717751
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
