@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.8710033076074972
+   "last_x": 0.8280044101433297
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -374,7 +374,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.01890359168242,
-   "last_x": 1.8988657844990549,
+   "last_x": 1.8175803402646504,
    "half_x": 2.01890359168242
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
@@ -384,7 +384,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.2290679304897314,
-   "last_x": 1.0797788309636651
+   "last_x": 1.090047393364929
   },
   "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
    "symbol": "CLAVTOSHI",
@@ -414,8 +414,8 @@
    "entry_ts": 1796950999.0050826,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.1633941093969145,
-   "last_x": 0.9922861150070126
+   "peak_x": 1.2587657784011221,
+   "last_x": 1.2587657784011221
   },
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
    "symbol": "MOONCAT",
@@ -424,7 +424,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.4288354898336415,
-   "last_x": 1.4541853710060735,
+   "last_x": 1.705307631370478,
    "half_x": 2.274095590176921
   },
   "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": {
@@ -434,7 +434,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.3763003165988237,
-   "last_x": 2.10719131614654,
+   "last_x": 2.230664857530529,
    "half_x": 2.3763003165988237
   },
   "FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump": {
@@ -455,7 +455,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.471021159153634,
-   "last_x": 2.1306347746090157,
+   "last_x": 2.1030358785648575,
    "half_x": 2.471021159153634
   }
  },
