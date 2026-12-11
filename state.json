@@ -323,7 +323,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.7043509272467904
+   "last_x": 0.7193295292439372
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.7833517089305402
+   "last_x": 0.7673649393605292
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -374,7 +374,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.1918714555765597,
-   "last_x": 1.1918714555765597
+   "last_x": 1.1238185255198487
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
    "symbol": "bob",
@@ -383,7 +383,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.2290679304897314,
-   "last_x": 1.170616113744076
+   "last_x": 1.2164296998420223
   },
   "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
    "symbol": "CLAVTOSHI",
@@ -392,7 +392,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.8234421364985164
+   "last_x": 0.5210682492581603
   }
  },
  "rejected_seen": {},
