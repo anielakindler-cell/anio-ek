@@ -323,7 +323,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.768188302425107
+   "last_x": 0.7842368045649073
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.7938257993384785
+   "last_x": 0.7767364939360529
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -374,7 +374,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.0765595463138,
-   "last_x": 2.0765595463138,
+   "last_x": 2.0340264650283553,
    "half_x": 2.01890359168242
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
@@ -384,7 +384,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.5963665086887837,
-   "last_x": 1.1034755134281202
+   "last_x": 1.137440758293839
   },
   "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
    "symbol": "CLAVTOSHI",
@@ -415,7 +415,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.3450210378681626,
-   "last_x": 1.156381486676017
+   "last_x": 1.1269284712482468
   },
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
    "symbol": "MOONCAT",
@@ -424,7 +424,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.4288354898336415,
-   "last_x": 1.5698442038552944,
+   "last_x": 1.5526802218114601,
    "half_x": 2.274095590176921
   },
   "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": {
@@ -434,7 +434,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.531433740388964,
-   "last_x": 2.1542288557213927,
+   "last_x": 2.164631388511985,
    "half_x": 2.3763003165988237
   },
   "FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump": {
@@ -454,8 +454,8 @@
    "entry_ts": 1796962164.3892426,
    "entry_day": "2026-12-11",
    "stage": 1,
-   "peak_x": 3.223551057957682,
-   "last_x": 2.8583256669733212,
+   "peak_x": 3.5280588776448942,
+   "last_x": 3.5280588776448942,
    "half_x": 2.471021159153634
   },
   "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump": {
@@ -464,8 +464,8 @@
    "entry_ts": 1796968979.2597196,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.0391966310333656,
-   "last_x": 0.9494655004859086
+   "peak_x": 1.0560414642047296,
+   "last_x": 1.0560414642047296
   }
  },
  "rejected_seen": {},
