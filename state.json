@@ -323,7 +323,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.7343081312410842
+   "last_x": 0.7360912981455063
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.9101433296582138
+   "last_x": 0.9244762954796031
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -374,7 +374,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.1918714555765597,
-   "last_x": 0.899810964083176
+   "last_x": 0.9120037807183365
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
    "symbol": "bob",
@@ -413,8 +413,8 @@
    "entry_ts": 1796950999.0050826,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.0,
-   "last_x": 0.982468443197756
+   "peak_x": 1.1633941093969145,
+   "last_x": 1.1633941093969145
   }
  },
  "rejected_seen": {},
