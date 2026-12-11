@@ -323,7 +323,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.7378744650499287
+   "last_x": 0.7653352353780313
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.8076074972436603
+   "last_x": 0.7905181918412347
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -373,8 +373,8 @@
    "entry_ts": 1796947287.0142868,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.6899810964083177,
-   "last_x": 1.6351606805293006
+   "peak_x": 1.8903591682419663,
+   "last_x": 1.8903591682419663
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
    "symbol": "bob",
@@ -383,7 +383,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.2290679304897314,
-   "last_x": 1.028436018957346
+   "last_x": 0.8649289099526067
   },
   "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
    "symbol": "CLAVTOSHI",
@@ -414,16 +414,17 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.1633941093969145,
-   "last_x": 0.861851332398317
+   "last_x": 0.8190743338008416
   },
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
    "symbol": "MOONCAT",
    "entry_price": 0.0003787,
    "entry_ts": 1796955323.50055,
    "entry_day": "2026-12-11",
-   "stage": 0,
-   "peak_x": 1.546606812780565,
-   "last_x": 1.3728545022445209
+   "stage": 1,
+   "peak_x": 2.274095590176921,
+   "last_x": 2.274095590176921,
+   "half_x": 2.274095590176921
   },
   "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": {
    "symbol": "QWOJAK",
@@ -432,7 +433,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.3763003165988237,
-   "last_x": 2.0045228403437356,
+   "last_x": 1.9828132066938036,
    "half_x": 2.3763003165988237
   },
   "FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump": {
@@ -442,7 +443,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.5126281705342687
+   "last_x": 0.43621154883971935
   }
  },
  "rejected_seen": {},
