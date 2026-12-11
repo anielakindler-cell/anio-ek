@@ -6,7 +6,8 @@
    "entry_ts": 1797016621.3364577,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.977124728669227
   }
  },
  "rejected_seen": {},
