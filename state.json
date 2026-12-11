@@ -1,5 +1,17 @@
 {
  "positions": {
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": {
+   "symbol": "Pois",
+   "entry_price": 0.0005989,
+   "entry_ts": 1797016621.3364577,
+   "entry_day": "2026-12-11",
+   "stage": 0,
+   "peak_x": 1.0
+  }
+ },
+ "rejected_seen": {},
+ "last_summary": "2026-12-11",
+ "archive_v1": {
   "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": {
    "symbol": "SATINU",
    "entry_price": 0.002252,
@@ -480,6 +492,5 @@
    "exit_x": 0.004133462908973112
   }
  },
- "rejected_seen": {},
- "last_summary": "2026-12-11"
+ "strategy": 2
 }
