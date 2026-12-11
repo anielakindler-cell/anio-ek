@@ -1,7 +1,7 @@
 name: Aniołek
 
 # GitHub uruchamia harmonogramy (cron) bardzo nieregularnie, dlatego Aniołek
-# pracuje w pętli: jedno uruchomienie skanuje co 10 minut przez ok. 5,5 godziny,
+# pracuje w pętli: nowe monety co 10 minut, alerty SPRZEDAJ co 2 minuty, przez ok. 5 godzin,
 # a na końcu samo uruchamia następne. Cron co 6 godzin to tylko zapas,
 # gdyby łańcuch się przerwał.
 
@@ -28,21 +28,25 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Skanuj co 10 minut
+      - name: Skanuj (kupno co 10 min, sprzedaż co 2 min)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           git config user.name "aniolek"
           git config user.email "actions@users.noreply.github.com"
-          for i in $(seq 1 30); do
-            python fomo_scout.py -v || echo "Skan nieudany, próbuję dalej"
+          for i in $(seq 1 150); do
+            if [ $(( (i - 1) % 5 )) -eq 0 ]; then
+              python fomo_scout.py -v || echo "Skan nieudany, próbuję dalej"
+            else
+              python fomo_scout.py --sells-only || echo "Sprawdzenie sprzedaży nieudane"
+            fi
             git add state.json
             if ! git diff --cached --quiet; then
               git commit -q -m "Aktualizacja stanu"
               git pull -q --rebase origin main && git push -q || echo "Zapis stanu nieudany"
             fi
-            [ "$i" -lt 30 ] && sleep 600
+            [ "$i" -lt 150 ] && sleep 115
           done
       - name: Uruchom następną zmianę
         if: always()

@@ -8,21 +8,23 @@ Automatyczna strategia, która co 10 minut szuka najgorętszych memecoinów na S
 
 Oparta na tym, co robią najlepsi traderzy Fomo: niemal cały ich zysk pochodzi z 1–3 tokenów, które urosły wielokrotnie, a nie z wysokiego odsetka trafień. Dlatego: **dużo małych zakładów po $2, szybko ucinamy złe, zwycięzcom pozwalamy rosnąć.**
 
-**Kiedy KUP** (wszystkie warunki naraz):
-- jest wśród 60 najgorętszych tokenów na Solanie (GeckoTerminal), ma co najmniej 150 różnych kupujących w ostatniej godzinie i 25 w ostatnich 15 minutach (zainteresowanie trwa),
-- wycena od $100 tys. do $15 mln, płynność od $20 tys., para istnieje od 30 min,
-- wolumen od $15 tys. na godzinę, więcej transakcji kupna niż sprzedaży,
-- nie urósł już ponad 300% w godzinę (za późno) i nie spada ponad 15%,
+**Kiedy KUP** (wszystkie warunki naraz, wersja 2 od 11.12 – ostrożniejsza):
+- jest wśród 60 najgorętszych tokenów na Solanie, ma co najmniej 150 różnych kupujących w ostatniej godzinie i 25 w ostatnich 15 minutach,
+- wycena od $300 tys. do $15 mln, płynność od $50 tys., para istnieje od 30 min,
+- wolumen od $15 tys. na godzinę, wyraźnie więcej transakcji kupna niż sprzedaży (min. 1,3 : 1),
+- nie urósł już ponad 100% w godzinę (nie gonimy) i nie spada ponad 15%,
+- to nie jest podróbka (inny token o tej samej nazwie na liście albo już alertowany w ostatnich 3 dniach),
 - RugCheck: brak dodruku i zamrażania, 10 największych portfeli ma maks. 35%.
 
-**Kiedy SPRZEDAJ:**
-1. Przy **2x** sprzedaj **połowę**. Odzyskujesz swoje $2, reszta „gra za darmo”.
-2. Resztę sprzedaj, gdy spadnie **50% od najwyższego punktu**.
-3. Jeśli zanim dojdzie do 2x spadnie do **40% wartości**, sprzedaj wszystko.
-4. Jeśli po **48 godzinach** nie urósł nawet o 20%, sprzedaj wszystko.
+**Kiedy SPRZEDAJ** (sprawdzane co 2 minuty):
+1. Przy **1,5x** sprzedaj **połowę**.
+2. Jeśli raz doszedł do **1,3x** i wrócił do ceny zakupu, sprzedaj wszystko (nie pozwalamy zysku zamienić w stratę).
+3. Resztę sprzedaj, gdy spadnie **35% od najwyższego punktu**.
+4. Spadek o **30%** od ceny zakupu: sprzedaj wszystko.
+5. Po **24 godzinach** bez wzrostu: sprzedaj wszystko.
 
-**Limity:** maks. 10 alertów kupna dziennie (czyli maks. $20 dziennie).
-Codziennie ok. 20:00 dostajesz podsumowanie: ile strategia zarobiła lub straciła.
+**Limity:** maks. 5 alertów kupna dziennie (czyli maks. $10 dziennie).
+Codziennie ok. 20:00 dostajesz podsumowanie, także po szacowanych opłatach Fomo.
 
 Wszystkie progi są na górze pliku `fomo_scout.py` w sekcji `CONFIG`.
 

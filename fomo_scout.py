@@ -38,26 +38,28 @@ CONFIG = {
     "min_buyers_h1": 150,          # min. różnych kupujących w ostatniej godzinie
     "min_recent_buyers": 25,       # min. kupujących w ostatnich 15 min (impet trwa)
     # Bezpieczeństwo
-    "min_liquidity_usd": 20_000,
-    "min_fdv_usd": 100_000,
+    "min_liquidity_usd": 50_000,
+    "min_fdv_usd": 300_000,
     "max_fdv_usd": 15_000_000,     # większość wielkich wzrostów startuje poniżej tego
     "min_age_minutes": 30,
     "max_rugcheck_score": 1000,
     "max_top10_holders_pct": 35,
     # Impet rynkowy
     "min_volume_h1_usd": 15_000,
-    "min_buy_sell_ratio_h1": 1.15,  # więcej kupujących niż sprzedających
-    "max_price_change_h1": 300,     # już +300% w godzinę = za późno
+    "min_buy_sell_ratio_h1": 1.30,  # wyraźnie więcej kupujących niż sprzedających
+    "max_price_change_h1": 100,     # już +100% w godzinę = za późno, nie gonimy
     "min_price_change_h1": -15,     # mocno spada = nie łapiemy noża
     # Wielkość i limity
     "buy_amount_usd": 2,
-    "max_buy_alerts_per_day": 10,   # max $20 dziennie
+    "max_buy_alerts_per_day": 5,    # max $10 dziennie - tylko najpewniejsze
     "max_buy_alerts_per_run": 3,
     # Zasady sprzedaży
-    "take_profit_x": 2.0,           # przy 2x sprzedaj połowę (odzyskujesz wkład)
-    "trailing_from_peak": 0.50,     # resztę sprzedaj, gdy spadnie 50% od szczytu
-    "stop_loss_x": 0.40,            # przed 2x: spadek do 40% wartości = sprzedaj wszystko
-    "time_stop_hours": 48,          # po 48h bez 2x i poniżej 1.2x = sprzedaj wszystko
+    "take_profit_x": 1.5,           # przy 1.5x sprzedaj połowę (wiele monet nie dochodzi do 2x)
+    "breakeven_arm_x": 1.3,         # gdy raz dojdzie do 1.3x, nie pozwalamy zejść na minus
+    "trailing_from_peak": 0.35,     # resztę sprzedaj, gdy spadnie 35% od szczytu
+    "stop_loss_x": 0.70,            # spadek o 30% = sprzedaj wszystko
+    "time_stop_hours": 24,          # po 24h bez wzrostu = sprzedaj wszystko
+    "copycat_days": 3,              # pomijaj podróbki: ta sama nazwa w ciągu 3 dni
 }
 
 HERE = Path(__file__).resolve().parent
@@ -190,7 +192,10 @@ def sell_signal(pos, p):
             return "half", f"urósł {x:.1f}x. Sprzedaj POŁOWĘ - odzyskujesz wkład, reszta gra za darmo."
         if x <= c["stop_loss_x"]:
             return "all", f"spadł do {x:.2f}x. Sprzedaj WSZYSTKO (stop-loss)."
-        if hours >= c["time_stop_hours"] and x < 1.2:
+        if pos["peak_x"] >= c["breakeven_arm_x"] and x <= 1.0:
+            return "all", (f"doszedł do {pos['peak_x']:.2f}x i wrócił do ceny zakupu. "
+                           f"Sprzedaj WSZYSTKO, zanim zejdzie na minus.")
+        if hours >= c["time_stop_hours"] and x < 1.15:
             return "all", f"{hours:.0f}h bez wzrostu ({x:.2f}x). Sprzedaj WSZYSTKO, uwolnij środki."
     elif pos["stage"] == 1 and x <= pos["peak_x"] * (1 - c["trailing_from_peak"]):
         return "all", (f"spadł o {c['trailing_from_peak']:.0%} od szczytu ({pos['peak_x']:.1f}x → "
@@ -274,8 +279,22 @@ def check_buys(st, verbose):
         print("Dzienny limit alertów kupna osiągnięty.")
         return
     main = trending()
-    cands = [t for m, t in main.items()
-             if m not in st["positions"] and t["buyers"] >= c["min_buyers_h1"]]
+    # podróbki: ta sama nazwa kilka razy na liście albo już alertowana w ostatnich dniach
+    names = {}
+    for t in main.values():
+        names[t["symbol"].upper()] = names.get(t["symbol"].upper(), 0) + 1
+    recent_names = {p["symbol"].upper() for p in st["positions"].values()
+                    if time.time() - p["entry_ts"] < c["copycat_days"] * 86400}
+    cands = []
+    for m, t in main.items():
+        if m in st["positions"] or t["buyers"] < c["min_buyers_h1"]:
+            continue
+        sym = t["symbol"].upper()
+        if names[sym] > 1 or sym in recent_names:
+            if verbose:
+                print(f"✗ {t['symbol']}: możliwa podróbka (ta sama nazwa)")
+            continue
+        cands.append(t)
     cands.sort(key=lambda t: t["buyers"], reverse=True)
     pairs = dexscreener([t["mint"] for t in cands]) if cands else {}
     sent = 0
@@ -304,7 +323,7 @@ def check_buys(st, verbose):
             f"RugCheck: {rc['score']} | Top10 portfeli: {rc['top10_pct']}%\n"
             f"Wyszukaj w Fomo po adresie:\n{t['mint']}\n"
             f"Wykres: {pair.get('url')}\n"
-            f"Plan: przy 2x sprzedaj połowę. Dostaniesz alert SPRZEDAJ.")
+            f"Plan: przy 1.5x sprzedaj połowę, przy -30% wszystko. Dostaniesz alert SPRZEDAJ.")
         sent += 1
     print(f"[{datetime.now():%H:%M}] Trending: {len(main)} tokenów, kandydatów {len(cands)}, alertów {sent}.")
 
@@ -318,25 +337,34 @@ def summary(st):
     value = sum(position_value(p, p.get("last_x", 1.0)) for p in pos)
     best = max(pos, key=lambda p: p.get("peak_x", 1))
     wins = sum(1 for p in pos if position_value(p, p.get("last_x", 1.0)) > CONFIG["buy_amount_usd"])
-    send(f"😇 Aniołek 📊 Podsumowanie strategii (symulacja, bez opłat Fomo)\n"
+    trades = len(pos) + sum(1 for p in pos if p.get("closed")) + sum(1 for p in pos if p["stage"] == 1)
+    fees = trades * 0.10  # szacunek: ok. $0.10 za transakcję w Fomo
+    net = value - fees
+    send(f"😇 Aniołek 📊 Podsumowanie (nowe zasady od 11.12)\n"
          f"Alertów kupna: {len(pos)} (otwarte: {sum(1 for p in pos if not p.get('closed'))})\n"
          f"Zainwestowane: ${invested:.2f} | Wartość teraz: ${value:.2f} "
          f"({(value / invested - 1) * 100:+.0f}%)\n"
+         f"Po szacowanych opłatach Fomo (${fees:.2f}): ${net:.2f} ({(net / invested - 1) * 100:+.0f}%)\n"
          f"Na plusie: {wins}/{len(pos)}\n"
-         f"Najlepszy: {best['symbol']} max {best.get('peak_x', 1):.1f}x\n"
-         f"Uwaga: opłata Fomo przy małych zakupach to ok. $0.10 lub 2% za transakcję.")
+         f"Najlepszy: {best['symbol']} max {best.get('peak_x', 1):.1f}x")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("-v", "--verbose", action="store_true")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--sells-only", action="store_true", help="tylko sprawdź alerty SPRZEDAJ")
     a = ap.parse_args()
     st = load_state()
+    if st.get("strategy") != 2:  # wyniki starej strategii odkładamy do archiwum
+        st.setdefault("archive_v1", {}).update(st["positions"])
+        st["positions"], st["strategy"] = {}, 2
     try:
         if a.summary:
             check_sells(st)
             summary(st)
+        elif a.sells_only:
+            check_sells(st)
         else:
             check_sells(st)
             check_buys(st, a.verbose)
