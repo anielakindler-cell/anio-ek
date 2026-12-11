@@ -323,7 +323,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.7831669044222539
+   "last_x": 0.7724679029957203
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.7872105843439912
+   "last_x": 0.775082690187431
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -374,7 +374,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.0765595463138,
-   "last_x": 1.948960302457467,
+   "last_x": 1.7504725897920606,
    "half_x": 2.01890359168242
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
@@ -384,7 +384,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.5963665086887837,
-   "last_x": 1.330963665086888
+   "last_x": 1.4162717219589258
   },
   "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
    "symbol": "CLAVTOSHI",
@@ -415,7 +415,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.3450210378681626,
-   "last_x": 1.0932678821879382
+   "last_x": 1.0680224403927068
   },
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
    "symbol": "MOONCAT",
@@ -424,7 +424,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.4288354898336415,
-   "last_x": 1.6313704779508844,
+   "last_x": 1.374174808555585,
    "half_x": 2.274095590176921
   },
   "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": {
@@ -434,7 +434,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.531433740388964,
-   "last_x": 2.4504748982360924,
+   "last_x": 2.456354590682949,
    "half_x": 2.3763003165988237
   },
   "FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump": {
@@ -455,7 +455,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 3.5280588776448942,
-   "last_x": 3.1683532658693654,
+   "last_x": 2.8399264029438824,
    "half_x": 2.471021159153634
   },
   "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump": {
@@ -464,8 +464,8 @@
    "entry_ts": 1796968979.2597196,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.0560414642047296,
-   "last_x": 0.9394233884029802
+   "peak_x": 1.1137026239067054,
+   "last_x": 1.1137026239067054
   }
  },
  "rejected_seen": {},
