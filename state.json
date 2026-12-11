@@ -323,7 +323,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0146219686162623,
-   "last_x": 0.7571326676176889
+   "last_x": 0.735021398002853
   },
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": {
    "symbol": "SHRINCS",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-10",
    "stage": 0,
    "peak_x": 1.0738699007717751,
-   "last_x": 0.7613009922822492
+   "last_x": 0.7420066152149944
   },
   "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump": {
    "symbol": "QOGE",
@@ -374,7 +374,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.0765595463138,
-   "last_x": 1.33648393194707,
+   "last_x": 1.4234404536862004,
    "half_x": 2.01890359168242
   },
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
@@ -384,7 +384,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.5963665086887837,
-   "last_x": 1.2037914691943128
+   "last_x": 0.863349131121643
   },
   "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
    "symbol": "CLAVTOSHI",
@@ -415,7 +415,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.3450210378681626,
-   "last_x": 1.1360448807854138
+   "last_x": 0.9537166900420757
   },
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
    "symbol": "MOONCAT",
@@ -424,8 +424,10 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 2.4288354898336415,
-   "last_x": 1.5957222075521522,
-   "half_x": 2.274095590176921
+   "last_x": 1.0314232902033271,
+   "half_x": 2.274095590176921,
+   "closed": true,
+   "exit_x": 1.0314232902033271
   },
   "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": {
    "symbol": "QWOJAK",
@@ -434,7 +436,7 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 4.486657620985979,
-   "last_x": 4.486657620985979,
+   "last_x": 2.990502035278155,
    "half_x": 2.3763003165988237
   },
   "FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump": {
@@ -455,8 +457,10 @@
    "entry_day": "2026-12-11",
    "stage": 1,
    "peak_x": 3.5280588776448942,
-   "last_x": 2.034038638454462,
-   "half_x": 2.471021159153634
+   "last_x": 1.2851885924563018,
+   "half_x": 2.471021159153634,
+   "closed": true,
+   "exit_x": 1.2851885924563018
   },
   "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump": {
    "symbol": "CLAVTOSHI",
@@ -465,7 +469,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.1137026239067054,
-   "last_x": 0.8033689666342727
+   "last_x": 0.826044703595724
   }
  },
  "rejected_seen": {},
