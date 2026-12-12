@@ -7,7 +7,7 @@
    "entry_day": "2026-12-11",
    "stage": 0,
    "peak_x": 1.030055101018534,
-   "last_x": 0.9455668725997664
+   "last_x": 0.9415595257972951
   },
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
    "symbol": "Punch",
@@ -37,8 +37,8 @@
    "entry_ts": 1797044075.8582218,
    "entry_day": "2026-12-12",
    "stage": 0,
-   "peak_x": 1.21190261496844,
-   "last_x": 1.21190261496844
+   "peak_x": 1.2452660054102795,
+   "last_x": 1.2452660054102795
   }
  },
  "rejected_seen": {},
