@@ -38,7 +38,7 @@
    "entry_day": "2026-12-12",
    "stage": 0,
    "peak_x": 1.4120829576194769,
-   "last_x": 1.2903516681695222
+   "last_x": 1.2452660054102795
   },
   "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump": {
    "symbol": "MoonPepe",
@@ -50,6 +50,14 @@
    "last_x": 0.5876125770263864,
    "closed": true,
    "exit_x": 0.5876125770263864
+  },
+  "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": {
+   "symbol": "BEAT",
+   "entry_price": 0.0006959,
+   "entry_ts": 1797067936.3107433,
+   "entry_day": "2026-12-12",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
