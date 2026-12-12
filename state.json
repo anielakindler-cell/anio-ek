@@ -40,7 +40,7 @@
    "entry_day": "2026-12-12",
    "stage": 0,
    "peak_x": 1.4120829576194769,
-   "last_x": 1.1587015329125339
+   "last_x": 1.1785392245266006
   },
   "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump": {
    "symbol": "MoonPepe",
@@ -59,8 +59,8 @@
    "entry_ts": 1797067936.3107433,
    "entry_day": "2026-12-12",
    "stage": 0,
-   "peak_x": 1.3267710877999714,
-   "last_x": 1.3001868084494899
+   "peak_x": 1.3453082339416584,
+   "last_x": 1.3453082339416584
   }
  },
  "rejected_seen": {},
