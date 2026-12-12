@@ -60,8 +60,16 @@
    "entry_day": "2026-12-12",
    "stage": 1,
    "peak_x": 2.1712889783014804,
-   "last_x": 2.0362120994395747,
+   "last_x": 2.001724385687599,
    "half_x": 1.6654691766058345
+  },
+  "7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5": {
+   "symbol": "PARK",
+   "entry_price": 0.0006567,
+   "entry_ts": 1797093993.470588,
+   "entry_day": "2026-12-12",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
