@@ -6,8 +6,8 @@
    "entry_ts": 1797016621.3364577,
    "entry_day": "2026-12-11",
    "stage": 0,
-   "peak_x": 1.030055101018534,
-   "last_x": 0.9732843546501921
+   "peak_x": 1.0358991484388045,
+   "last_x": 1.0358991484388045
   },
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
    "symbol": "Punch",
@@ -38,7 +38,7 @@
    "entry_day": "2026-12-12",
    "stage": 0,
    "peak_x": 1.260595130748422,
-   "last_x": 1.218214607754734
+   "last_x": 1.2380522993688008
   },
   "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump": {
    "symbol": "MoonPepe",
@@ -47,7 +47,7 @@
    "entry_day": "2026-12-12",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9491230842155158
+   "last_x": 0.9154684784326117
   }
  },
  "rejected_seen": {},
