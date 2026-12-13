@@ -83,7 +83,7 @@
    "entry_day": "2026-12-13",
    "stage": 1,
    "peak_x": 2.129413873454024,
-   "last_x": 1.842624126187489,
+   "last_x": 1.9071518193224595,
    "half_x": 1.5276931349704248
   },
   "9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump": {
@@ -115,7 +115,7 @@
    "entry_day": "2026-12-13",
    "stage": 0,
    "peak_x": 1.002588996763754,
-   "last_x": 0.8550161812297736
+   "last_x": 0.8608414239482202
   },
   "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump": {
    "symbol": "BITPENGU",
@@ -124,7 +124,7 @@
    "entry_day": "2026-12-13",
    "stage": 1,
    "peak_x": 1.5910067779798314,
-   "last_x": 1.1901140684410645,
+   "last_x": 1.2268143494792527,
    "half_x": 1.5910067779798314
   }
  },
