@@ -74,7 +74,7 @@
    "entry_day": "2026-12-12",
    "stage": 0,
    "peak_x": 1.1650677630577129,
-   "last_x": 1.0497944266788488
+   "last_x": 1.0656311862342014
   },
   "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump": {
    "symbol": "BEATCAT",
@@ -83,7 +83,7 @@
    "entry_day": "2026-12-13",
    "stage": 1,
    "peak_x": 2.129413873454024,
-   "last_x": 1.946585409571608,
+   "last_x": 1.9788492561390931,
    "half_x": 1.5276931349704248
   },
   "9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump": {
@@ -115,7 +115,7 @@
    "entry_day": "2026-12-13",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9472491909385115
+   "last_x": 0.9268608414239483
   }
  },
  "rejected_seen": {},
