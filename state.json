@@ -74,7 +74,7 @@
    "entry_day": "2026-12-12",
    "stage": 0,
    "peak_x": 1.1650677630577129,
-   "last_x": 1.1087254454088624
+   "last_x": 1.107811786203746
   },
   "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump": {
    "symbol": "BEATCAT",
@@ -83,8 +83,10 @@
    "entry_day": "2026-12-13",
    "stage": 1,
    "peak_x": 2.129413873454024,
-   "last_x": 1.9698870765370138,
-   "half_x": 1.5276931349704248
+   "last_x": 0.7564079584154867,
+   "half_x": 1.5276931349704248,
+   "closed": true,
+   "exit_x": 0.7564079584154867
   },
   "9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump": {
    "symbol": "Ł",
@@ -115,7 +117,7 @@
    "entry_day": "2026-12-13",
    "stage": 0,
    "peak_x": 1.002588996763754,
-   "last_x": 0.8977346278317153
+   "last_x": 0.9546925566343043
   },
   "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump": {
    "symbol": "BITPENGU",
@@ -124,8 +126,10 @@
    "entry_day": "2026-12-13",
    "stage": 1,
    "peak_x": 1.5910067779798314,
-   "last_x": 1.0365349644569348,
-   "half_x": 1.5910067779798314
+   "last_x": 0.961811869730534,
+   "half_x": 1.5910067779798314,
+   "closed": true,
+   "exit_x": 0.961811869730534
   }
  },
  "rejected_seen": {},
