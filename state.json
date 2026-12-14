@@ -142,7 +142,7 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.2160721607216074,
-   "last_x": 0.9805931392647261
+   "last_x": 0.9943966106327731
   },
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
    "symbol": "BROK",
@@ -151,7 +151,7 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.0083650190114068,
-   "last_x": 0.885171102661597
+   "last_x": 0.8692015209125474
   },
   "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
    "symbol": "Snowloop",
@@ -160,7 +160,7 @@
    "entry_day": "2026-12-14",
    "stage": 1,
    "peak_x": 1.8520021645021645,
-   "last_x": 1.8520021645021645,
+   "last_x": 1.224025974025974,
    "half_x": 1.7234848484848484
   }
  },
