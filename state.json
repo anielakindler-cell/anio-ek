@@ -142,7 +142,7 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.2160721607216074,
-   "last_x": 0.8182315156484898
+   "last_x": 0.931119311193112
   },
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
    "symbol": "BROK",
@@ -151,16 +151,17 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.0083650190114068,
-   "last_x": 0.8448669201520913
+   "last_x": 0.8859315589353612
   },
   "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
    "symbol": "Snowloop",
    "entry_price": 0.0007392,
    "entry_ts": 1797216112.4460242,
    "entry_day": "2026-12-14",
-   "stage": 0,
-   "peak_x": 1.408279220779221,
-   "last_x": 1.408279220779221
+   "stage": 1,
+   "peak_x": 1.7234848484848484,
+   "last_x": 1.7234848484848484,
+   "half_x": 1.7234848484848484
   }
  },
  "rejected_seen": {},
