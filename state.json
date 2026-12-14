@@ -134,6 +134,14 @@
    "half_x": 1.5910067779798314,
    "closed": true,
    "exit_x": 0.961811869730534
+  },
+  "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": {
+   "symbol": "SI-01",
+   "entry_price": 0.0007317,
+   "entry_ts": 1797211352.6739576,
+   "entry_day": "2026-12-14",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
