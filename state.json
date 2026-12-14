@@ -142,8 +142,10 @@
    "entry_day": "2026-12-14",
    "stage": 1,
    "peak_x": 2.0144868115347823,
-   "last_x": 1.4609812764794317,
-   "half_x": 1.5552822194888616
+   "last_x": 1.2844061773951074,
+   "half_x": 1.5552822194888616,
+   "closed": true,
+   "exit_x": 1.2844061773951074
   },
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
    "symbol": "BROK",
@@ -186,7 +188,7 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.2372764786795047,
-   "last_x": 1.094910591471802
+   "last_x": 1.0969738651994498
   }
  },
  "rejected_seen": {},
