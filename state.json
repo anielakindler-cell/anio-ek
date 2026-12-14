@@ -142,7 +142,7 @@
    "entry_day": "2026-12-14",
    "stage": 1,
    "peak_x": 2.0144868115347823,
-   "last_x": 2.0144868115347823,
+   "last_x": 1.977586442531092,
    "half_x": 1.5552822194888616
   },
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
@@ -152,7 +152,7 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.0083650190114068,
-   "last_x": 0.7571102661596958
+   "last_x": 0.7487452471482889
   },
   "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
    "symbol": "Snowloop",
@@ -165,6 +165,14 @@
    "half_x": 1.7234848484848484,
    "closed": true,
    "exit_x": 1.1953463203463204
+  },
+  "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump": {
+   "symbol": "Dogeball",
+   "entry_price": 0.000823,
+   "entry_ts": 1797219089.4328027,
+   "entry_day": "2026-12-14",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
