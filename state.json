@@ -142,7 +142,7 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.2160721607216074,
-   "last_x": 0.952302856361897
+   "last_x": 0.979636463031297
   },
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
    "symbol": "BROK",
@@ -150,7 +150,8 @@
    "entry_ts": 1797213138.101089,
    "entry_day": "2026-12-14",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0083650190114068,
+   "last_x": 1.0083650190114068
   }
  },
  "rejected_seen": {},
