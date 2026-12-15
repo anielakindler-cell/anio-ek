@@ -188,16 +188,17 @@
    "entry_day": "2026-12-14",
    "stage": 0,
    "peak_x": 1.2372764786795047,
-   "last_x": 0.9594222833562586
+   "last_x": 0.9546079779917468
   },
   "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": {
    "symbol": "BEIGHTS",
    "entry_price": 0.0008615,
    "entry_ts": 1797293003.1328363,
    "entry_day": "2026-12-15",
-   "stage": 0,
-   "peak_x": 1.4463145676146256,
-   "last_x": 1.3975623911781776
+   "stage": 1,
+   "peak_x": 1.710969239698201,
+   "last_x": 1.710969239698201,
+   "half_x": 1.710969239698201
   },
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "symbol": "SKYNET",
@@ -228,7 +229,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9817518248175183
+   "last_x": 0.9835766423357665
   }
  },
  "rejected_seen": {},
