@@ -233,7 +233,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0474452554744527,
-   "last_x": 0.9945255474452556
+   "last_x": 1.0
   },
   "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": {
    "symbol": "Vibed",
@@ -242,7 +242,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0565687789799072,
-   "last_x": 0.7922720247295209
+   "last_x": 0.7901081916537867
   }
  },
  "rejected_seen": {},
