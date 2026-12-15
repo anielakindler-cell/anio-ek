@@ -197,7 +197,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.1408009286128846,
-   "last_x": 1.1408009286128846
+   "last_x": 1.058154381892049
   },
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "symbol": "SKYNET",
@@ -220,6 +220,14 @@
    "last_x": 0.6354395604395604,
    "closed": true,
    "exit_x": 0.6354395604395604
+  },
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
+   "symbol": "CLAUDIA",
+   "entry_price": 0.01096,
+   "entry_ts": 1797297102.0862515,
+   "entry_day": "2026-12-15",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
