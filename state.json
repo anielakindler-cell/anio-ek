@@ -199,7 +199,7 @@
    "entry_day": "2026-12-15",
    "stage": 1,
    "peak_x": 1.710969239698201,
-   "last_x": 1.2780034822983168,
+   "last_x": 1.192106790481718,
    "half_x": 1.710969239698201
   },
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
@@ -231,7 +231,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0474452554744527,
-   "last_x": 0.9662408759124088
+   "last_x": 0.9698905109489052
   },
   "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": {
    "symbol": "Vibed",
@@ -240,7 +240,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0565687789799072,
-   "last_x": 0.8420401854714065
+   "last_x": 0.8476043276661515
   }
  },
  "rejected_seen": {},
