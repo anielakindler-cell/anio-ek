@@ -255,7 +255,7 @@
    "entry_day": "2026-12-16",
    "stage": 0,
    "peak_x": 1.0993843447669305,
-   "last_x": 1.0993843447669305
+   "last_x": 1.0457343887423043
   },
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": {
    "symbol": "LOOKSMAX",
@@ -264,7 +264,7 @@
    "entry_day": "2026-12-16",
    "stage": 0,
    "peak_x": 1.0172708618331052,
-   "last_x": 0.9064637482900137
+   "last_x": 0.9201436388508892
   },
   "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": {
    "symbol": "BitBalls",
@@ -273,7 +273,7 @@
    "entry_day": "2026-12-16",
    "stage": 1,
    "peak_x": 2.21605078213557,
-   "last_x": 1.5699387893901608,
+   "last_x": 1.6050782135570165,
    "half_x": 1.5914758558150082
   }
  },
