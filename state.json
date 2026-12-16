@@ -233,7 +233,9 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0474452554744527,
-   "last_x": 0.9352189781021899
+   "last_x": 0.9397810218978103,
+   "closed": true,
+   "exit_x": 0.9397810218978103
   },
   "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": {
    "symbol": "Vibed",
@@ -253,7 +255,7 @@
    "entry_day": "2026-12-16",
    "stage": 0,
    "peak_x": 1.050131926121372,
-   "last_x": 0.8554089709762533
+   "last_x": 0.8561125769569041
   },
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": {
    "symbol": "LOOKSMAX",
@@ -262,7 +264,7 @@
    "entry_day": "2026-12-16",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9801641586867303
+   "last_x": 0.9991450068399453
   }
  },
  "rejected_seen": {},
