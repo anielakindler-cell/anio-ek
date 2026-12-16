@@ -233,7 +233,7 @@
    "entry_day": "2026-12-15",
    "stage": 0,
    "peak_x": 1.0474452554744527,
-   "last_x": 0.9507299270072994
+   "last_x": 0.9425182481751826
   },
   "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": {
    "symbol": "Vibed",
@@ -245,6 +245,14 @@
    "last_x": 0.6930448222565688,
    "closed": true,
    "exit_x": 0.6930448222565688
+  },
+  "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": {
+   "symbol": "DMR",
+   "entry_price": 0.001137,
+   "entry_ts": 1797382005.2278035,
+   "entry_day": "2026-12-16",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
