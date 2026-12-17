@@ -299,8 +299,8 @@
    "entry_ts": 1797461703.2389562,
    "entry_day": "2026-12-16",
    "stage": 0,
-   "peak_x": 1.0617215610296153,
-   "last_x": 1.0524494879601438
+   "peak_x": 1.1032383061168003,
+   "last_x": 1.1032383061168003
   },
   "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
    "symbol": "ASSTRA",
@@ -309,7 +309,7 @@
    "entry_day": "2026-12-17",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9348848142924308
+   "last_x": 0.955571227080395
   }
  },
  "rejected_seen": {},
