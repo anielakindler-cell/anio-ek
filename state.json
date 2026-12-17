@@ -300,7 +300,15 @@
    "entry_day": "2026-12-16",
    "stage": 0,
    "peak_x": 1.0545253252145033,
-   "last_x": 1.0458068087461942
+   "last_x": 1.0190977027401051
+  },
+  "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
+   "symbol": "ASSTRA",
+   "entry_price": 0.0004254,
+   "entry_ts": 1797465796.3544502,
+   "entry_day": "2026-12-17",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
