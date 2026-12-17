@@ -322,8 +322,16 @@
    "entry_day": "2026-12-17",
    "stage": 1,
    "peak_x": 1.688214426487978,
-   "last_x": 1.4804887662593613,
+   "last_x": 1.4828537642885298,
    "half_x": 1.5151754040204966
+  },
+  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
+   "symbol": "JOB",
+   "entry_price": 0.001989,
+   "entry_ts": 1797523150.7256522,
+   "entry_day": "2026-12-17",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
