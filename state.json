@@ -334,7 +334,7 @@
    "entry_day": "2026-12-17",
    "stage": 0,
    "peak_x": 1.2121669180492711,
-   "last_x": 1.1040723981900453
+   "last_x": 1.1256913021618906
   },
   "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump": {
    "symbol": "Gem",
@@ -365,7 +365,7 @@
    "entry_day": "2026-12-18",
    "stage": 1,
    "peak_x": 1.9512506380806534,
-   "last_x": 1.6003062787136293,
+   "last_x": 1.5288412455334355,
    "half_x": 1.7062276671771315
   },
   "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": {
@@ -374,8 +374,8 @@
    "entry_ts": 1797600471.2181041,
    "entry_day": "2026-12-18",
    "stage": 0,
-   "peak_x": 1.1647304140601729,
-   "last_x": 1.0630026809651474
+   "peak_x": 1.3109919571045578,
+   "last_x": 1.3109919571045578
   }
  },
  "rejected_seen": {},
