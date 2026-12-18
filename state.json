@@ -334,7 +334,7 @@
    "entry_day": "2026-12-17",
    "stage": 0,
    "peak_x": 1.2121669180492711,
-   "last_x": 1.0055304172951232
+   "last_x": 0.9678230266465562
   },
   "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump": {
    "symbol": "Gem",
@@ -354,7 +354,7 @@
    "entry_day": "2026-12-18",
    "stage": 0,
    "peak_x": 1.0296863526696738,
-   "last_x": 0.8673030525542851
+   "last_x": 0.864365886919123
   }
  },
  "rejected_seen": {},
