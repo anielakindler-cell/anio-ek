@@ -412,7 +412,7 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.1947334200260078,
-   "last_x": 0.9856957087126138
+   "last_x": 1.0110533159947985
   },
   "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": {
    "symbol": "three",
@@ -420,7 +420,8 @@
    "entry_ts": 1797654235.2747605,
    "entry_day": "2026-12-19",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.9993578767123288
   }
  },
  "rejected_seen": {},
