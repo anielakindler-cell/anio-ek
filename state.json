@@ -404,6 +404,14 @@
    "last_x": 0.7770944741532977,
    "closed": true,
    "exit_x": 0.7770944741532977
+  },
+  "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": {
+   "symbol": "Claude",
+   "entry_price": 0.0003076,
+   "entry_ts": 1797644784.740369,
+   "entry_day": "2026-12-19",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
