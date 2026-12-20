@@ -444,7 +444,7 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.0382703777335984,
-   "last_x": 0.834493041749503
+   "last_x": 0.8334990059642148
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
@@ -465,6 +465,14 @@
    "stage": 0,
    "peak_x": 1.083220108695652,
    "last_x": 1.0728600543478262
+  },
+  "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump": {
+   "symbol": "OS",
+   "entry_price": 0.0005847,
+   "entry_ts": 1797775167.5173917,
+   "entry_day": "2026-12-20",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
