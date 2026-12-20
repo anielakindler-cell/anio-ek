@@ -444,7 +444,9 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.0382703777335984,
-   "last_x": 0.7072564612326044
+   "last_x": 0.6933399602385686,
+   "closed": true,
+   "exit_x": 0.6933399602385686
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
