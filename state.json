@@ -453,7 +453,7 @@
    "entry_day": "2026-12-20",
    "stage": 0,
    "peak_x": 1.023082145281738,
-   "last_x": 0.991174473862865
+   "last_x": 0.9837067209775968
   },
   "utLyQQCPvjuCc6zeaXdsFeEC3JNdxKS3vxaZWoGdoge": {
    "symbol": "OGDOGE",
@@ -462,7 +462,7 @@
    "entry_day": "2026-12-20",
    "stage": 0,
    "peak_x": 1.030570652173913,
-   "last_x": 0.9950747282608695
+   "last_x": 1.0161345108695652
   }
  },
  "rejected_seen": {},
