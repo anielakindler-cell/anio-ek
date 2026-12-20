@@ -444,7 +444,7 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.0382703777335984,
-   "last_x": 0.8653081510934394
+   "last_x": 0.8658051689860836
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
@@ -453,7 +453,7 @@
    "entry_day": "2026-12-20",
    "stage": 0,
    "peak_x": 1.0122199592668024,
-   "last_x": 0.9837067209775968
+   "last_x": 0.9748811948404617
   }
  },
  "rejected_seen": {},
