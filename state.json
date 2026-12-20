@@ -435,7 +435,7 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.0214876033057851,
-   "last_x": 0.856611570247934
+   "last_x": 0.8553719008264462
   },
   "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": {
    "symbol": "OTC",
@@ -453,7 +453,7 @@
    "entry_day": "2026-12-20",
    "stage": 0,
    "peak_x": 1.0122199592668024,
-   "last_x": 0.9837067209775968
+   "last_x": 0.9884589273591311
   }
  },
  "rejected_seen": {},
