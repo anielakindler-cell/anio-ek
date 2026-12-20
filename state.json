@@ -435,7 +435,7 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.0214876033057851,
-   "last_x": 0.8607438016528927
+   "last_x": 0.8471074380165291
   },
   "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": {
    "symbol": "OTC",
@@ -444,7 +444,7 @@
    "entry_day": "2026-12-19",
    "stage": 0,
    "peak_x": 1.0382703777335984,
-   "last_x": 0.8956262425447317
+   "last_x": 0.8921471172962226
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
@@ -452,8 +452,8 @@
    "entry_ts": 1797738419.0932305,
    "entry_day": "2026-12-20",
    "stage": 0,
-   "peak_x": 1.1086218601493552,
-   "last_x": 1.103869653767821
+   "peak_x": 1.1303462321792261,
+   "last_x": 1.1303462321792261
   },
   "utLyQQCPvjuCc6zeaXdsFeEC3JNdxKS3vxaZWoGdoge": {
    "symbol": "OGDOGE",
