@@ -491,6 +491,14 @@
    "last_x": 0.6950605778191986,
    "closed": true,
    "exit_x": 0.6950605778191986
+  },
+  "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": {
+   "symbol": "MISANTHROPIC",
+   "entry_price": 0.0006282,
+   "entry_ts": 1797813083.8524046,
+   "entry_day": "2026-12-21",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
