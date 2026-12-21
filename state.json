@@ -512,7 +512,7 @@
    "entry_day": "2026-12-21",
    "stage": 0,
    "peak_x": 1.4140652402665732,
-   "last_x": 1.180287618379516
+   "last_x": 1.2008067344791302
   },
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": {
    "symbol": "PEARL",
@@ -521,7 +521,7 @@
    "entry_day": "2026-12-21",
    "stage": 0,
    "peak_x": 1.1243830207305034,
-   "last_x": 0.8832322662529967
+   "last_x": 0.8792835989282188
   },
   "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
    "symbol": "SOLC",
@@ -529,8 +529,8 @@
    "entry_ts": 1797835136.1457176,
    "entry_day": "2026-12-21",
    "stage": 0,
-   "peak_x": 1.0,
-   "last_x": 0.9795501022494888
+   "peak_x": 1.0199386503067485,
+   "last_x": 1.0199386503067485
   }
  },
  "rejected_seen": {},
