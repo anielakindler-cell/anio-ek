@@ -468,7 +468,9 @@
    "entry_day": "2026-12-20",
    "stage": 0,
    "peak_x": 1.0932404891304348,
-   "last_x": 1.0803328804347827
+   "last_x": 1.0803328804347827,
+   "closed": true,
+   "exit_x": 1.0803328804347827
   },
   "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump": {
    "symbol": "OS",
@@ -510,7 +512,7 @@
    "entry_day": "2026-12-21",
    "stage": 0,
    "peak_x": 1.275692739389688,
-   "last_x": 1.228691687127324
+   "last_x": 1.1318835496317081
   }
  },
  "rejected_seen": {},
