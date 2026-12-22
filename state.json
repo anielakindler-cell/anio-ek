@@ -534,8 +534,10 @@
    "entry_day": "2026-12-21",
    "stage": 1,
    "peak_x": 4.551806407634629,
-   "last_x": 3.150988411724608,
-   "half_x": 1.5422631220177234
+   "last_x": 2.8987730061349697,
+   "half_x": 1.5422631220177234,
+   "closed": true,
+   "exit_x": 2.8987730061349697
   },
   "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": {
    "symbol": "BUTTHOLE",
@@ -555,7 +557,7 @@
    "entry_day": "2026-12-22",
    "stage": 0,
    "peak_x": 1.0445998445998446,
-   "last_x": 1.0035742035742037
+   "last_x": 0.9704739704739704
   }
  },
  "rejected_seen": {},
