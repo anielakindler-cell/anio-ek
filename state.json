@@ -560,6 +560,14 @@
    "last_x": 0.9936285936285937,
    "closed": true,
    "exit_x": 0.9936285936285937
+  },
+  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
+   "symbol": "Pilly",
+   "entry_price": 0.0009418,
+   "entry_ts": 1797928173.3984754,
+   "entry_day": "2026-12-22",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
