@@ -591,7 +591,7 @@
    "entry_day": "2026-12-22",
    "stage": 0,
    "peak_x": 1.0256410256410255,
-   "last_x": 0.9812271062271061
+   "last_x": 0.9748168498168497
   },
   "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": {
    "symbol": "BANTHROPIC",
@@ -600,7 +600,7 @@
    "entry_day": "2026-12-22",
    "stage": 1,
    "peak_x": 2.25850109964473,
-   "last_x": 1.7036034511926916,
+   "last_x": 1.7255963457959738,
    "half_x": 1.5019455252918288
   }
  },
