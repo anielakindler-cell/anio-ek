@@ -635,7 +635,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.0595637583892619,
-   "last_x": 0.884018456375839
+   "last_x": 0.878775167785235
   },
   "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
    "symbol": "Grinch",
@@ -644,7 +644,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.0530115511551155,
-   "last_x": 0.809612211221122
+   "last_x": 0.8042491749174917
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "symbol": "Poppy",
@@ -653,7 +653,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9758551307847082
+   "last_x": 0.9856639839034205
   }
  },
  "rejected_seen": {},
