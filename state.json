@@ -612,7 +612,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.055689623166883,
-   "last_x": 0.8119547057731575
+   "last_x": 0.8286615927232226
   },
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
    "symbol": "ROBO",
@@ -621,7 +621,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.153596889176928,
-   "last_x": 1.0492546986390148
+   "last_x": 1.061244329228775
   }
  },
  "rejected_seen": {},
