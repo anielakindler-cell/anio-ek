@@ -612,7 +612,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.055689623166883,
-   "last_x": 0.8082420642286987
+   "last_x": 0.7755708186374606
   },
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
    "symbol": "ROBO",
@@ -621,7 +621,15 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.153596889176928,
-   "last_x": 1.0657809462086845
+   "last_x": 1.1267012313674658
+  },
+  "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": {
+   "symbol": "Rings",
+   "entry_price": 0.004768,
+   "entry_ts": 1797988396.4508877,
+   "entry_day": "2026-12-23",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
