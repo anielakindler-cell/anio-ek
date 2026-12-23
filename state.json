@@ -644,7 +644,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.0530115511551155,
-   "last_x": 0.8151815181518152
+   "last_x": 0.7646452145214522
   },
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "symbol": "Poppy",
@@ -653,7 +653,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.2442152917505032,
-   "last_x": 0.875
+   "last_x": 0.8757545271629779
   }
  },
  "rejected_seen": {},
