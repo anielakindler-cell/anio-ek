@@ -604,6 +604,22 @@
    "half_x": 1.5019455252918288,
    "closed": true,
    "exit_x": 1.4339367281339874
+  },
+  "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump": {
+   "symbol": "ADA",
+   "entry_price": 0.0005387,
+   "entry_ts": 1797984316.9592597,
+   "entry_day": "2026-12-23",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
+   "symbol": "ROBO",
+   "entry_price": 0.0003086,
+   "entry_ts": 1797984318.8901434,
+   "entry_day": "2026-12-23",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
