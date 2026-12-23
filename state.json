@@ -637,7 +637,7 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.0595637583892619,
-   "last_x": 0.8584312080536914
+   "last_x": 0.9385486577181208
   },
   "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
    "symbol": "Grinch",
@@ -657,7 +657,9 @@
    "entry_day": "2026-12-23",
    "stage": 0,
    "peak_x": 1.2442152917505032,
-   "last_x": 0.7014587525150905
+   "last_x": 0.6843561368209256,
+   "closed": true,
+   "exit_x": 0.6843561368209256
   }
  },
  "rejected_seen": {},
