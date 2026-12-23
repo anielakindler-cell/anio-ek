@@ -591,7 +591,7 @@
    "entry_day": "2026-12-22",
    "stage": 0,
    "peak_x": 1.0913461538461537,
-   "last_x": 1.0444139194139193
+   "last_x": 1.0439560439560438
   },
   "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": {
    "symbol": "BANTHROPIC",
@@ -611,7 +611,8 @@
    "entry_ts": 1797984316.9592597,
    "entry_day": "2026-12-23",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.055689623166883,
+   "last_x": 1.055689623166883
   },
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
    "symbol": "ROBO",
@@ -619,7 +620,8 @@
    "entry_ts": 1797984318.8901434,
    "entry_day": "2026-12-23",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0333765392093324,
+   "last_x": 1.0333765392093324
   }
  },
  "rejected_seen": {},
