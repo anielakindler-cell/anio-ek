@@ -660,6 +660,14 @@
    "last_x": 0.6843561368209256,
    "closed": true,
    "exit_x": 0.6843561368209256
+  },
+  "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": {
+   "symbol": "ELONIUS",
+   "entry_price": 0.0003198,
+   "entry_ts": 1798073835.094419,
+   "entry_day": "2026-12-24",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
