@@ -682,7 +682,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.1512639867384997,
-   "last_x": 1.0984251968503937
+   "last_x": 1.1040198922503108
   },
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
    "symbol": "Imagine",
@@ -691,7 +691,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.3661697990926767,
-   "last_x": 1.189889825016202
+   "last_x": 1.230200907323396
   },
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
    "symbol": "JUNE",
@@ -700,7 +700,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.494671403197158,
-   "last_x": 1.22202486678508
+   "last_x": 1.1456483126110124
   },
   "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
    "symbol": "KolMas",
@@ -708,8 +708,8 @@
    "entry_ts": 1798092972.948445,
    "entry_day": "2026-12-24",
    "stage": 1,
-   "peak_x": 1.6606048626210714,
-   "last_x": 1.6606048626210714,
+   "peak_x": 1.840679976279897,
+   "last_x": 1.840679976279897,
    "half_x": 1.6606048626210714
   }
  },
