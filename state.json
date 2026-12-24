@@ -682,7 +682,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.1966431827600497,
-   "last_x": 0.8454206382096975
+   "last_x": 0.886655615416494
   },
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
    "symbol": "Imagine",
@@ -691,8 +691,10 @@
    "entry_day": "2026-12-24",
    "stage": 1,
    "peak_x": 1.8535320803629294,
-   "last_x": 1.239144523655217,
-   "half_x": 1.5541153596889177
+   "last_x": 1.1870382372002592,
+   "half_x": 1.5541153596889177,
+   "closed": true,
+   "exit_x": 1.1870382372002592
   },
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
    "symbol": "JUNE",
