@@ -670,8 +670,10 @@
    "entry_day": "2026-12-24",
    "stage": 1,
    "peak_x": 1.544090056285178,
-   "last_x": 1.178861788617886,
-   "half_x": 1.544090056285178
+   "last_x": 0.8070669168230142,
+   "half_x": 1.544090056285178,
+   "closed": true,
+   "exit_x": 0.8070669168230142
   },
   "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
    "symbol": "Qavvi",
@@ -680,7 +682,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.1139660174057189,
-   "last_x": 1.0859925404061335
+   "last_x": 1.055325321176958
   }
  },
  "rejected_seen": {},
