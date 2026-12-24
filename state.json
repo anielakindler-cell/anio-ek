@@ -682,7 +682,9 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.1966431827600497,
-   "last_x": 0.711562370493162
+   "last_x": 0.6993369249896395,
+   "closed": true,
+   "exit_x": 0.6993369249896395
   },
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
    "symbol": "Imagine",
