@@ -682,7 +682,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.1139660174057189,
-   "last_x": 0.935142975549109
+   "last_x": 0.9328636552009946
   },
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
    "symbol": "Imagine",
@@ -699,8 +699,8 @@
    "entry_ts": 1798087080.2974691,
    "entry_day": "2026-12-24",
    "stage": 0,
-   "peak_x": 1.4325044404973357,
-   "last_x": 1.425399644760213
+   "peak_x": 1.4769094138543517,
+   "last_x": 1.4769094138543517
   }
  },
  "rejected_seen": {},
