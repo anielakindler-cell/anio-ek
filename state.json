@@ -690,8 +690,8 @@
    "entry_ts": 1798081632.1788712,
    "entry_day": "2026-12-24",
    "stage": 0,
-   "peak_x": 1.0141283214517174,
-   "last_x": 1.0015554115359688
+   "peak_x": 1.0243681140635126,
+   "last_x": 1.0243681140635126
   },
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
    "symbol": "JUNE",
@@ -700,7 +700,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.0994671403197158,
-   "last_x": 0.9973357015985791
+   "last_x": 0.9964476021314387
   }
  },
  "rejected_seen": {},
