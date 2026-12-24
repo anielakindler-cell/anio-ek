@@ -668,9 +668,10 @@
    "entry_price": 0.0003198,
    "entry_ts": 1798073835.094419,
    "entry_day": "2026-12-24",
-   "stage": 0,
-   "peak_x": 1.4252657911194497,
-   "last_x": 1.4252657911194497
+   "stage": 1,
+   "peak_x": 1.544090056285178,
+   "last_x": 1.544090056285178,
+   "half_x": 1.544090056285178
   },
   "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
    "symbol": "Qavvi",
@@ -679,7 +680,7 @@
    "entry_day": "2026-12-24",
    "stage": 0,
    "peak_x": 1.1139660174057189,
-   "last_x": 1.0893079154579361
+   "last_x": 1.0646498135101534
   }
  },
  "rejected_seen": {},
