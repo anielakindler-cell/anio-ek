@@ -729,7 +729,7 @@
    "entry_day": "2026-12-25",
    "stage": 0,
    "peak_x": 1.138713019454357,
-   "last_x": 0.766777944054334
+   "last_x": 0.7639000805801772
   },
   "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
    "symbol": "KEKIUS",
@@ -742,6 +742,14 @@
    "half_x": 1.5575030750307504,
    "closed": true,
    "exit_x": 0.25046125461254615
+  },
+  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+   "symbol": "ZECT",
+   "entry_price": 0.0003059,
+   "entry_ts": 1798158655.9615738,
+   "entry_day": "2026-12-25",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
