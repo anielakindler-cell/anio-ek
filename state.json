@@ -729,7 +729,7 @@
    "entry_day": "2026-12-25",
    "stage": 0,
    "peak_x": 1.138713019454357,
-   "last_x": 0.7954414642569356
+   "last_x": 0.8182341429722574
   },
   "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
    "symbol": "KEKIUS",
@@ -749,8 +749,8 @@
    "entry_ts": 1798158655.9615738,
    "entry_day": "2026-12-25",
    "stage": 0,
-   "peak_x": 1.058842759071592,
-   "last_x": 1.058842759071592
+   "peak_x": 1.0895717554756457,
+   "last_x": 1.0895717554756457
   }
  },
  "rejected_seen": {},
