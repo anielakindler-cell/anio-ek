@@ -729,7 +729,7 @@
    "entry_day": "2026-12-25",
    "stage": 0,
    "peak_x": 1.138713019454357,
-   "last_x": 0.8502359848048808
+   "last_x": 0.8869575227351214
   },
   "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
    "symbol": "KEKIUS",
@@ -750,7 +750,7 @@
    "entry_day": "2026-12-25",
    "stage": 0,
    "peak_x": 1.1611637790127494,
-   "last_x": 1.0983981693363845
+   "last_x": 1.010787839163125
   },
   "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": {
    "symbol": "KM",
@@ -759,7 +759,7 @@
    "entry_day": "2026-12-25",
    "stage": 1,
    "peak_x": 1.9713824140318483,
-   "last_x": 1.9713824140318483,
+   "last_x": 1.589429956150473,
    "half_x": 1.6965151165474268
   },
   "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": {
@@ -768,7 +768,8 @@
    "entry_ts": 1798160345.0138457,
    "entry_day": "2026-12-25",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.9470535447203111
   }
  },
  "rejected_seen": {},
