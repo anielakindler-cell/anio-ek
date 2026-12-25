@@ -721,6 +721,22 @@
    "half_x": 1.6606048626210714,
    "closed": true,
    "exit_x": 1.243131053567899
+  },
+  "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": {
+   "symbol": "SI",
+   "entry_price": 0.0008687,
+   "entry_ts": 1798156833.7962427,
+   "entry_day": "2026-12-25",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
+   "symbol": "KEKIUS",
+   "entry_price": 0.0006504,
+   "entry_ts": 1798156834.6317918,
+   "entry_day": "2026-12-25",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
