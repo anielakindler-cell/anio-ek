@@ -824,6 +824,14 @@
    "last_x": 0.9631768026687195,
    "closed": true,
    "exit_x": 0.9631768026687195
+  },
+  "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": {
+   "symbol": "ARRAKEEN",
+   "entry_price": 0.001307,
+   "entry_ts": 1798278961.320656,
+   "entry_day": "2026-12-26",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
