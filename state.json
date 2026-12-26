@@ -799,7 +799,7 @@
    "entry_day": "2026-12-26",
    "stage": 0,
    "peak_x": 1.080763896297877,
-   "last_x": 1.080763896297877
+   "last_x": 1.0539848501013551
   },
   "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": {
    "symbol": "JESUS",
@@ -811,6 +811,14 @@
    "last_x": 0.6902025177887248,
    "closed": true,
    "exit_x": 0.6902025177887248
+  },
+  "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": {
+   "symbol": "JellyStocks",
+   "entry_price": 0.0007794,
+   "entry_ts": 1798252515.4446664,
+   "entry_day": "2026-12-26",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
