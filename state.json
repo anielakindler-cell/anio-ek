@@ -779,6 +779,14 @@
    "last_x": 0.0313490876458271,
    "closed": true,
    "exit_x": 0.0313490876458271
+  },
+  "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": {
+   "symbol": "ZECARD",
+   "entry_price": 0.0004337,
+   "entry_ts": 1798243593.685051,
+   "entry_day": "2026-12-26",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
