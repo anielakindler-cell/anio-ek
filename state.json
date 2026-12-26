@@ -799,7 +799,7 @@
    "entry_day": "2026-12-26",
    "stage": 0,
    "peak_x": 1.0050144030726555,
-   "last_x": 0.8638642910487571
+   "last_x": 0.9083537821401899
   },
   "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": {
    "symbol": "JESUS",
@@ -808,7 +808,9 @@
    "entry_day": "2026-12-26",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.8125342090859332
+   "last_x": 0.6902025177887248,
+   "closed": true,
+   "exit_x": 0.6902025177887248
   }
  },
  "rejected_seen": {},
