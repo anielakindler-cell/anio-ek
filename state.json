@@ -799,7 +799,15 @@
    "entry_day": "2026-12-26",
    "stage": 0,
    "peak_x": 1.0050144030726555,
-   "last_x": 0.9283047050037341
+   "last_x": 0.8723994452149793
+  },
+  "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": {
+   "symbol": "JESUS",
+   "entry_price": 0.0003654,
+   "entry_ts": 1798248901.3204253,
+   "entry_day": "2026-12-26",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
