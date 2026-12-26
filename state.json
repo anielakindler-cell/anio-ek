@@ -791,6 +791,14 @@
    "half_x": 1.522711551763892,
    "closed": true,
    "exit_x": 0.6882637768042426
+  },
+  "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
+   "symbol": "TAPP",
+   "entry_price": 0.0009373,
+   "entry_ts": 1798248305.9068398,
+   "entry_day": "2026-12-26",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
