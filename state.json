@@ -843,7 +843,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.1403130059363193,
-   "last_x": 0.8208310847274689
+   "last_x": 0.833783054506206
   },
   "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
    "symbol": "ZANT",
@@ -863,7 +863,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.0256199479380737,
-   "last_x": 0.8861487875051377
+   "last_x": 0.8528565556925606
   },
   "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": {
    "symbol": "$1PILLY",
@@ -872,7 +872,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.1345177664974617,
-   "last_x": 1.1030456852791877
+   "last_x": 1.0818950930626057
   },
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
    "symbol": "$1",
@@ -881,7 +881,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.0534716679968077,
-   "last_x": 1.0526735833998404
+   "last_x": 1.0391061452513966
   }
  },
  "rejected_seen": {},
