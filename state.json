@@ -842,8 +842,8 @@
    "entry_ts": 1798330051.5020788,
    "entry_day": "2026-12-27",
    "stage": 0,
-   "peak_x": 1.1095520777118186,
-   "last_x": 1.1095520777118186
+   "peak_x": 1.1386940097139773,
+   "last_x": 1.1386940097139773
   },
   "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
    "symbol": "ZANT",
@@ -852,7 +852,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.7081019687026755
+   "last_x": 0.7248864209994952
   },
   "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": {
    "symbol": "OpiumBird",
@@ -861,7 +861,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.0256199479380737,
-   "last_x": 1.0182216742019454
+   "last_x": 1.0153445677490067
   }
  },
  "rejected_seen": {},
