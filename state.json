@@ -835,6 +835,30 @@
    "last_x": 0.8232593726090283,
    "closed": true,
    "exit_x": 0.8232593726090283
+  },
+  "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": {
+   "symbol": "1SOL",
+   "entry_price": 0.001853,
+   "entry_ts": 1798330051.5020788,
+   "entry_day": "2026-12-27",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
+   "symbol": "ZANT",
+   "entry_price": 0.0007924,
+   "entry_ts": 1798330052.4102468,
+   "entry_day": "2026-12-27",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": {
+   "symbol": "OpiumBird",
+   "entry_price": 0.0007299,
+   "entry_ts": 1798330066.0560908,
+   "entry_day": "2026-12-27",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
