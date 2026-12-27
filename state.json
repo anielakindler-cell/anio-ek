@@ -863,9 +863,10 @@
    "entry_price": 0.0007299,
    "entry_ts": 1798330066.0560908,
    "entry_day": "2026-12-27",
-   "stage": 0,
-   "peak_x": 1.4481435813125085,
-   "last_x": 1.4454034799287572
+   "stage": 1,
+   "peak_x": 1.504315659679408,
+   "last_x": 1.504315659679408,
+   "half_x": 1.504315659679408
   },
   "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": {
    "symbol": "$1PILLY",
