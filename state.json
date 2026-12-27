@@ -865,7 +865,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.0256199479380737,
-   "last_x": 0.9156048773804631
+   "last_x": 0.9034114262227702
   },
   "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": {
    "symbol": "$1PILLY",
@@ -885,7 +885,7 @@
    "entry_day": "2026-12-27",
    "stage": 0,
    "peak_x": 1.4285714285714286,
-   "last_x": 1.3655227454110137
+   "last_x": 1.3687150837988826
   }
  },
  "rejected_seen": {},
