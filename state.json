@@ -900,7 +900,7 @@
    "entry_day": "2026-12-28",
    "stage": 1,
    "peak_x": 1.8663449433487203,
-   "last_x": 1.7624842635333615,
+   "last_x": 1.782417121275703,
    "half_x": 1.528535459504826
   },
   "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": {
@@ -910,7 +910,7 @@
    "entry_day": "2026-12-28",
    "stage": 0,
    "peak_x": 1.0584038054968288,
-   "last_x": 0.9891649048625794
+   "last_x": 1.0066067653276956
   },
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
    "symbol": "CLAVICULAR",
@@ -919,8 +919,16 @@
    "entry_day": "2026-12-28",
    "stage": 1,
    "peak_x": 1.6112444292080905,
-   "last_x": 1.2684264655467947,
+   "last_x": 1.244429208090504,
    "half_x": 1.5186835790195408
+  },
+  "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": {
+   "symbol": "BONNIE",
+   "entry_price": 0.0006001,
+   "entry_ts": 1798428434.3809965,
+   "entry_day": "2026-12-28",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
