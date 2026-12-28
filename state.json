@@ -865,7 +865,7 @@
    "entry_day": "2026-12-27",
    "stage": 1,
    "peak_x": 1.9482120838471024,
-   "last_x": 1.586518701191944,
+   "last_x": 1.528976572133169,
    "half_x": 1.504315659679408
   },
   "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": {
@@ -890,6 +890,14 @@
    "half_x": 1.5434956105347166,
    "closed": true,
    "exit_x": 1.023144453312051
+  },
+  "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": {
+   "symbol": "MEOWZILLA",
+   "entry_price": 0.0009532,
+   "entry_ts": 1798416565.5445962,
+   "entry_day": "2026-12-28",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
