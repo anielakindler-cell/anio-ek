@@ -912,7 +912,7 @@
    "entry_day": "2026-12-28",
    "stage": 0,
    "peak_x": 1.0771670190274842,
-   "last_x": 0.9904862579281184
+   "last_x": 1.0221987315010572
   },
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
    "symbol": "CLAVICULAR",
@@ -933,8 +933,10 @@
    "entry_day": "2026-12-28",
    "stage": 1,
    "peak_x": 2.629561739710048,
-   "last_x": 1.8613564405932344,
-   "half_x": 1.5887352107982002
+   "last_x": 1.6847192134644224,
+   "half_x": 1.5887352107982002,
+   "closed": true,
+   "exit_x": 1.6847192134644224
   },
   "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": {
    "symbol": "RUSHMINE",
@@ -943,7 +945,7 @@
    "entry_day": "2026-12-28",
    "stage": 0,
    "peak_x": 1.3454106280193237,
-   "last_x": 1.1492408557625948
+   "last_x": 1.1590752242926154
   }
  },
  "rejected_seen": {},
