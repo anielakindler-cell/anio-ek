@@ -900,7 +900,7 @@
    "entry_day": "2026-12-28",
    "stage": 0,
    "peak_x": 1.4897188417960554,
-   "last_x": 1.398447335291649
+   "last_x": 1.4467058329836342
   },
   "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": {
    "symbol": "HUSS",
@@ -908,7 +908,8 @@
    "entry_ts": 1798421244.9759045,
    "entry_day": "2026-12-28",
    "stage": 0,
-   "peak_x": 1.0
+   "peak_x": 1.0,
+   "last_x": 0.998678646934461
   }
  },
  "rejected_seen": {},
