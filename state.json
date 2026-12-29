@@ -912,7 +912,7 @@
    "entry_day": "2026-12-28",
    "stage": 0,
    "peak_x": 1.101215644820296,
-   "last_x": 0.8995771670190275
+   "last_x": 0.8985200845665963
   },
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
    "symbol": "CLAVICULAR",
@@ -956,7 +956,7 @@
    "entry_day": "2026-12-29",
    "stage": 0,
    "peak_x": 1.1659819227608874,
-   "last_x": 1.1659819227608874
+   "last_x": 1.0402629416598193
   },
   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
    "symbol": "2027",
@@ -965,7 +965,7 @@
    "entry_day": "2026-12-29",
    "stage": 0,
    "peak_x": 1.0,
-   "last_x": 0.9220055710306407
+   "last_x": 0.9480501392757661
   }
  },
  "rejected_seen": {},
