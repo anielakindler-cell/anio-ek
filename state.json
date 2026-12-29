@@ -970,7 +970,7 @@
    "entry_day": "2026-12-29",
    "stage": 1,
    "peak_x": 2.6768802228412256,
-   "last_x": 2.071030640668524,
+   "last_x": 2.047353760445682,
    "half_x": 1.6392757660167132
   },
   "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump": {
@@ -980,7 +980,7 @@
    "entry_day": "2026-12-29",
    "stage": 0,
    "peak_x": 1.0549236269093272,
-   "last_x": 1.047611309717257
+   "last_x": 1.0323366915827104
   }
  },
  "rejected_seen": {},
