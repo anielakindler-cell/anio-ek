@@ -948,6 +948,22 @@
    "last_x": 0.9837819185645272,
    "closed": true,
    "exit_x": 0.9837819185645272
+  },
+  "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": {
+   "symbol": "warcoin",
+   "entry_price": 0.001217,
+   "entry_ts": 1798503232.4119549,
+   "entry_day": "2026-12-29",
+   "stage": 0,
+   "peak_x": 1.0
+  },
+  "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
+   "symbol": "2027",
+   "entry_price": 0.000718,
+   "entry_ts": 1798503239.7015216,
+   "entry_day": "2026-12-29",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
