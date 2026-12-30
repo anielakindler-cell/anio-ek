@@ -1020,6 +1020,14 @@
    "last_x": 0.6924321409311522,
    "closed": true,
    "exit_x": 0.6924321409311522
+  },
+  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
+   "symbol": "AINN",
+   "entry_price": 0.0005414,
+   "entry_ts": 1798674930.6501894,
+   "entry_day": "2026-12-30",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
