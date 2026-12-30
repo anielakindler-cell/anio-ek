@@ -1006,7 +1006,7 @@
    "entry_day": "2026-12-29",
    "stage": 0,
    "peak_x": 1.2638259292837715,
-   "last_x": 1.0290117860380779
+   "last_x": 1.1260199456029012
   },
   "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
    "symbol": "Claudinator",
@@ -1015,7 +1015,7 @@
    "entry_day": "2026-12-30",
    "stage": 0,
    "peak_x": 1.0708250943735393,
-   "last_x": 0.9644076936904548
+   "last_x": 0.953262628078375
   }
  },
  "rejected_seen": {},
