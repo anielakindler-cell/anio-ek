@@ -1006,7 +1006,15 @@
    "entry_day": "2026-12-29",
    "stage": 0,
    "peak_x": 1.2638259292837715,
-   "last_x": 0.9945602901178604
+   "last_x": 1.0081595648232093
+  },
+  "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
+   "symbol": "Claudinator",
+   "entry_price": 0.0005563,
+   "entry_ts": 1798594382.2651627,
+   "entry_day": "2026-12-30",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
