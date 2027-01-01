@@ -1049,7 +1049,7 @@
    "entry_day": "2027-01-01",
    "stage": 1,
    "peak_x": 1.624278606965174,
-   "last_x": 1.2,
+   "last_x": 1.2007960199004974,
    "half_x": 1.581094527363184
   },
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
@@ -1059,7 +1059,7 @@
    "entry_day": "2027-01-01",
    "stage": 0,
    "peak_x": 1.07782864617397,
-   "last_x": 0.9876825812077611
+   "last_x": 0.8747547416612166
   }
  },
  "rejected_seen": {},
