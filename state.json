@@ -1088,6 +1088,14 @@
    "last_x": 0.9805992670834232,
    "closed": true,
    "exit_x": 0.9805992670834232
+  },
+  "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": {
+   "symbol": "DIABLO",
+   "entry_price": 0.0005078,
+   "entry_ts": 1798826068.827476,
+   "entry_day": "2027-01-01",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
