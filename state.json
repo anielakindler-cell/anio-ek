@@ -1040,7 +1040,7 @@
    "entry_day": "2026-12-31",
    "stage": 0,
    "peak_x": 1.4918767507002801,
-   "last_x": 1.0420168067226891
+   "last_x": 1.015686274509804
   },
   "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
    "symbol": "$LEANBOY",
@@ -1049,7 +1049,7 @@
    "entry_day": "2027-01-01",
    "stage": 1,
    "peak_x": 1.624278606965174,
-   "last_x": 1.1854726368159203,
+   "last_x": 1.1611940298507464,
    "half_x": 1.581094527363184
   },
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
@@ -1059,7 +1059,7 @@
    "entry_day": "2027-01-01",
    "stage": 0,
    "peak_x": 1.07782864617397,
-   "last_x": 0.9592326139088729
+   "last_x": 0.9886636145628952
   }
  },
  "rejected_seen": {},
