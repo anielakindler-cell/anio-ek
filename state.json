@@ -1074,7 +1074,7 @@
    "entry_day": "2027-01-01",
    "stage": 0,
    "peak_x": 1.3572037510656438,
-   "last_x": 1.0375106564364875
+   "last_x": 1.0724637681159421
   },
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
    "symbol": "SAM",
@@ -1083,7 +1083,7 @@
    "entry_day": "2027-01-01",
    "stage": 0,
    "peak_x": 1.1849536538046992,
-   "last_x": 0.9329596895882734
+   "last_x": 1.0194007329165768
   }
  },
  "rejected_seen": {},
