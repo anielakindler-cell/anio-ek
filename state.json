@@ -1040,7 +1040,7 @@
    "entry_day": "2026-12-31",
    "stage": 0,
    "peak_x": 1.4918767507002801,
-   "last_x": 1.154248366013072
+   "last_x": 1.130905695611578
   },
   "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
    "symbol": "$LEANBOY",
@@ -1048,8 +1048,8 @@
    "entry_ts": 1798780313.6317432,
    "entry_day": "2027-01-01",
    "stage": 0,
-   "peak_x": 1.1554228855721393,
-   "last_x": 1.1554228855721393
+   "peak_x": 1.2479601990049751,
+   "last_x": 1.2479601990049751
   }
  },
  "rejected_seen": {},
