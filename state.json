@@ -1051,7 +1051,7 @@
    "entry_day": "2027-01-01",
    "stage": 1,
    "peak_x": 1.624278606965174,
-   "last_x": 1.0585074626865671,
+   "last_x": 1.081592039800995,
    "half_x": 1.581094527363184
   },
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
@@ -1072,7 +1072,7 @@
    "entry_day": "2027-01-01",
    "stage": 0,
    "peak_x": 1.3572037510656438,
-   "last_x": 1.1466325660699064
+   "last_x": 1.1526001705029838
   },
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
    "symbol": "SAM",
@@ -1081,7 +1081,7 @@
    "entry_day": "2027-01-01",
    "stage": 0,
    "peak_x": 1.1849536538046992,
-   "last_x": 1.1599482647122226
+   "last_x": 1.0862254796292306
   }
  },
  "rejected_seen": {},
