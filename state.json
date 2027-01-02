@@ -1099,6 +1099,14 @@
    "last_x": 0.6563607719574637,
    "closed": true,
    "exit_x": 0.6563607719574637
+  },
+  "zPZeroW6crdUm26yDqf2VF5A2L3RJWhqTvBVGKQpump": {
+   "symbol": "TINA",
+   "entry_price": 0.01281,
+   "entry_ts": 1798881245.3581188,
+   "entry_day": "2027-01-02",
+   "stage": 0,
+   "peak_x": 1.0
   }
  },
  "rejected_seen": {},
